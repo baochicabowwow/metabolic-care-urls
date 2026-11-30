@@ -22,10 +22,17 @@ Public URLs are on the `www.krestrel.com` custom domain (`CNAME`).
 
 ## Two stylesheets — keep them separate
 
-- `assets/style.css`: the original styles. **The app-facing pages depend on it** (privacy, terms,
-  support, oauth consent, invite). Don't restyle or rename its rules.
-- `assets/site.css`: the marketing design ("Warm Editorial"). Every class is prefixed `k-`.
-  Loaded by the homepage, `/features/`, `/ai/` and the blog (blog posts load both files).
+- `assets/style.css`: the original styles. Don't restyle or rename its rules: the AI sign-in page
+  (`oauth/consent/`, whose inline styles use its variables) and the invite page depend on it.
+- `assets/site.css`: the site design. Every class is prefixed `k-`.
+  - Marketing pages (home, `/features/`, `/ai/`, blog index) load only `site.css` (`<body class="k">`).
+  - Document pages (privacy, terms, support and its guides, blog posts, `oauth/consent/`,
+    `invite/accept/`) load `style.css` then `site.css` with `<body class="k-doc">`. The `.k-doc`
+    layer restyles their `.card`, `.callout`, `.btn`, `.toc`, `.shot` and tables to match.
+- All pages share the same `k-header` / `k-footer`. The sign-in and invite pages use a minimal version
+  (Privacy and Support links only, no "Get the app" button) so nobody wanders off mid-connection.
+- **Never change anything inside `<main>` of `oauth/consent/` or `invite/accept/`** without testing the
+  real Claude/ChatGPT sign-in and an invite link: their scripts find elements by id there.
 
 ## Screenshots
 

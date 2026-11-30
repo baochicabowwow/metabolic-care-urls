@@ -325,3 +325,43 @@ body.k :focus-visible, .k-header :focus-visible, .k-footer :focus-visible { outl
 .k-blog-grid > li:nth-child(-n+2) { grid-column: span 3; }
 @media (max-width: 900px) { .k-blog-grid { grid-template-columns: 1fr 1fr; } .k-blog-grid > li, .k-blog-grid > li:nth-child(-n+2) { grid-column: auto; } }
 @media (max-width: 560px) { .k-blog-grid { grid-template-columns: 1fr; } }
+
+/* ---------- document pages (<body class="k-doc">) ----------
+   Legal, support, AI sign-in, invite and blog posts keep their style.css markup (.card,
+   .callout, .btn, .toc, .shot, tables) — this layer only restyles it to match the marketing
+   pages. Selectors are scoped to .k-doc so style.css stays untouched for anything else. */
+.k-doc { font-family: var(--k-font); background: var(--k-bg); color: var(--k-ink); }
+.k-doc main.wrap { max-width: 780px; padding: clamp(32px, 5vw, 56px) max(20px, env(safe-area-inset-right, 0px)) 72px max(20px, env(safe-area-inset-left, 0px)); }
+.k-doc main h1 { font-size: clamp(32px, 4.4vw, 46px); line-height: 1.08; font-weight: 700; letter-spacing: -0.025em; margin: 0 0 10px; text-wrap: balance; }
+.k-doc main h2 { font-size: clamp(22px, 2.4vw, 27px); line-height: 1.2; font-weight: 700; letter-spacing: -0.015em; margin: 44px 0 12px; padding-top: 0; text-wrap: balance; }
+.k-doc main h3 { font-size: 18.5px; font-weight: 700; margin: 26px 0 6px; }
+.k-doc main p, .k-doc main li { line-height: 1.65; }
+.k-doc main :is(p, li, td, figcaption) > a:not([class]), .k-doc main :is(p, li, td) > strong > a:not([class]) { color: var(--k-slate-d); font-weight: 700; text-decoration: underline; text-decoration-color: var(--k-apricot); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.k-doc main :is(p, li, td, figcaption) > a:not([class]):hover { text-decoration-color: currentColor; }
+.k-doc .updated { color: var(--k-muted); font-size: 14.5px; margin: 0 0 18px; }
+.k-doc .card { background: var(--k-card); border: 1px solid var(--k-line); border-radius: 22px; box-shadow: none; padding: 22px 26px; }
+.k-doc .card h3:first-child, .k-doc .card h2:first-child { margin-top: 0; }
+.k-doc .callout { background: var(--k-slate-l); border: 0; border-radius: 18px; padding: 16px 20px; font-size: 16px; }
+.k-doc .callout.warn { background: var(--k-apricot-l); }
+.k-doc .btn { background: var(--k-ink); color: var(--k-bg) !important; border: 1.5px solid var(--k-ink); box-shadow: none; font-weight: 800; padding: 12px 22px; text-decoration: none !important; }
+.k-doc .btn:hover { background: var(--k-ink); filter: brightness(1.12); }
+.k-doc .btn.secondary { background: transparent; color: var(--k-ink) !important; border-color: var(--k-line); }
+.k-doc .btn.secondary:hover { border-color: var(--k-ink); filter: none; }
+.k-doc table { box-shadow: none; border: 1px solid var(--k-line); border-radius: 16px; background: var(--k-card); }
+.k-doc th { background: var(--k-alt); }
+.k-doc .toc { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 15px; padding: 14px 0; margin: 8px 0 10px; border-block: 1px solid var(--k-line); }
+.k-doc .toc a { margin: 0; text-decoration: none; color: var(--k-muted) !important; font-weight: 700; }
+.k-doc .toc a:hover { color: var(--k-ink) !important; }
+.k-doc .shot img { box-shadow: 0 24px 44px -28px rgba(16, 25, 35, 0.45); border-radius: 22px; }
+.k-doc .grid .card { padding: 20px 22px; }
+.k-doc .mail { font-weight: 800; }
+.k-doc input[type=email], .k-doc input[type=password], .k-doc input[type=text], .k-doc select { border-radius: 12px; padding: 10px 12px; border-color: var(--k-line); }
+.k-doc input:focus-visible, .k-doc select:focus-visible { outline: 3px solid var(--k-apricot); outline-offset: 1px; }
+@media (max-width: 560px) { .k-doc .card { padding: 18px 18px; } }
+/* Wide tables (privacy policy) scroll inside themselves on phones instead of widening the page. */
+@media (max-width: 760px) { .k-doc main table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; } }
+.k-doc main p.toc > a:not([class]), .k-doc main .k-crumbs li > a:not([class]) { text-decoration: none; color: var(--k-muted) !important; }
+.k-doc main p.toc > a:not([class]):hover, .k-doc main .k-crumbs li > a:not([class]):hover { color: var(--k-ink) !important; }
+/* AI sign-in page keeps its own narrower column; outline buttons need a visible edge. */
+.k-doc main.wrap.consent { max-width: 680px; }
+.k-doc .btn.secondary { border-color: var(--k-muted); }
