@@ -20,9 +20,9 @@ operations; follow #183 for portal details.
 
 ## Still to do on the website
 
-- [ ] **Privacy policy retention (#183 §1.3):** section 7 states retention for the care log, but
-      not for **Recent AI activity** (`mcp_audit`) or **AI drafts** (`ai_drafts`). OpenAI's
-      guideline 4.1 asks for retention timelines. Add them (counsel to review).
+- [x] **Privacy policy retention (#183 §1.3):** section 7 now states retention for Recent AI activity
+      (`mcp_audit`, kept while the account is active, deleted with the account) and AI drafts
+      (`ai_drafts`, deleted with the child's records). Added 1 December 2026; have counsel confirm.
 - [ ] **Directory badge:** once Claude publishes the listing, add an "Add to Claude" button on
       `/ai/` and the homepage linking to `https://claude.ai/directory/connectors/krestrel`.
 - [ ] **ChatGPT domain challenge (#183 §3.2):** put OpenAI's token in
