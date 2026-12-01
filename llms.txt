@@ -1,11 +1,11 @@
 # Krestrel
 
-> Krestrel is a free iPhone and iPad app for parents and caregivers of children with inherited metabolic conditions such as phenylketonuria (PKU), maple syrup urine disease (MSUD), classical homocystinuria (HCU), glutaric aciduria type 1 (GA1), isovaleric acidemia (IVA) and pyridoxine-dependent epilepsy (PDE). It keeps the whole care log in one place, built around the metabolic diet: daily protein against the range the family's metabolic dietitian sets, meals, formula and feeds, lab results, medicines, growth, appointments, a health log and an emergency plan, shared with every caregiver. It connects to Claude and ChatGPT. No ads, no third-party tracking.
+> Krestrel is an iPhone and iPad app for parents and caregivers of children with inherited metabolic conditions such as phenylketonuria (PKU), maple syrup urine disease (MSUD), classical homocystinuria (HCU), glutaric aciduria type 1 (GA1), isovaleric acidemia (IVA) and pyridoxine-dependent epilepsy (PDE). It keeps the whole care log in one place, built around the metabolic diet: daily protein against the range the family's metabolic dietitian sets, meals, formula and feeds, lab results, medicines, growth, appointments, a health log and an emergency plan, shared with every caregiver. It connects to Claude and ChatGPT. No ads, no third-party tracking.
 
 Krestrel is a record-keeping tool, not medical advice. It never recommends diets, protein targets, formulas or doses; the care team sets those. Nutrient figures are reference values from public food-composition tables and may not match specific products.
 
 - App Store: https://apps.apple.com/us/app/krestrel/id6784455861
-- Price: free; no ads
+- Price: free to download; no ads
 - Platforms: iPhone and iPad (iOS 16 or later). English only.
 - Publisher contact: support@krestrel.com
 
