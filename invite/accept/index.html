@@ -7,25 +7,23 @@
   <title>Krestrel — Circle invitation</title>
   <meta name="description" content="Accept your invitation to a Krestrel circle." />
   <link rel="stylesheet" href="../../assets/style.css" />
+  <link rel="stylesheet" href="../../assets/site.css" />
   <link rel="icon" href="../../assets/brand/icon.svg" type="image/svg+xml" />
   <link rel="icon" href="../../assets/brand/favicon-32.png" sizes="32x32" />
   <link rel="icon" href="../../assets/brand/favicon-16.png" sizes="16x16" />
   <link rel="apple-touch-icon" href="../../assets/brand/apple-touch-icon.png" />
   <meta name="theme-color" content="#4E6E8C" />
 </head>
-<body>
-  <header class="site">
-    <div class="wrap">
-      <a class="brand" href="../../"><img class="logo" src="../../assets/brand/icon.svg" alt="" width="32" height="32" /> Krestrel</a>
-      <nav>
-        <a href="../../privacy/">Privacy</a>
-        <a href="../../terms/">Terms</a>
-        <a href="../../support/">Support</a>
-      </nav>
-    </div>
-  </header>
+<body class="k-doc">
+<a class="k-skip" href="#main">Skip to content</a>
+<header class="k-header">
+  <div class="k-wrap">
+    <a class="k-logo" href="../../"><img src="../../assets/brand/icon.svg" alt="" width="36" height="36" />Krestrel</a>
+    <nav class="k-nav" aria-label="Main"><a href="../../privacy/">Privacy</a><a href="../../support/">Support</a></nav>
+  </div>
+</header>
 
-  <main class="wrap">
+  <main id="main" class="wrap">
     <div id="valid" hidden>
       <h1>You're invited</h1>
       <p>Someone invited you to join their circle on <strong>Krestrel</strong>.
@@ -61,16 +59,11 @@
     </div>
   </main>
 
-  <footer class="site">
-    <div class="wrap">
-      <nav>
-        <a href="../../privacy/">Privacy</a>
-        <a href="../../terms/">Terms</a>
-        <a href="../../support/">Support</a>
-      </nav>
-      <span class="copy">© 2026 Krestrel</span>
-    </div>
-  </footer>
+<footer class="k-footer">
+  <div class="k-wrap">
+    <nav aria-label="Footer"><a href="../../privacy/">Privacy</a><a href="../../terms/">Terms</a><a href="../../support/">Support</a><span class="k-copy">&copy; 2026 Krestrel</span></nav>
+  </div>
+</footer>
 
   <script>
     // circle_invites.token is 32 random bytes hex-encoded — the same shape the
