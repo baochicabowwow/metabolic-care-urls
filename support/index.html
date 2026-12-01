@@ -26,48 +26,87 @@
 
   <main id="main" class="wrap">
     <h1>Support</h1>
-    <p class="updated">Contact information and answers to common questions.</p>
+    <p class="updated">Contact information and answers to common questions. Updated December 1, 2026.</p>
 
     <div class="card">
       <h3>Contact us</h3>
       <p>Email <a class="mail" href="mailto:support@krestrel.com">support@krestrel.com</a> and we'll get
         back to you within <strong>2 business days</strong>. When reporting a problem, it helps to include
-        your device model, iOS/Android version, and a short description of what happened.</p>
+        your iPhone or iPad model, iOS version, and a short description of what happened.</p>
       <p><a class="btn" href="mailto:support@krestrel.com?subject=Krestrel%20Support">Email support</a></p>
     </div>
 
     <h2>Frequently asked questions</h2>
 
-    <h3>How do I create an account?</h3>
-    <p>Open the app and tap Sign up. Enter your name, email, and a password, and confirm that you are the
-      parent/legal guardian and 18 or older. We'll email you a 6-digit code — enter it in the app to verify
-      your account. No links to click.</p>
+    <h3 id="create-account">How do I create an account?</h3>
+    <p>Open the app and tap <strong>Sign up</strong>. Choose <strong>Start a new circle</strong>, or
+      <strong>Join an existing circle</strong> if someone invited you. Enter your name, a family or circle name, your
+      email and a password (at least 8 characters). Tick the box confirming you're the parent or legal guardian, 18 or
+      older, and agree to the Privacy Policy and Terms of Use, then tap <strong>Create account</strong>. We'll email you
+      a 6-digit code: enter it and tap <strong>Verify &amp; continue</strong>. There's no link to click.</p>
 
     <h3>I didn't get my verification code.</h3>
-    <p>Check your spam/junk folder and confirm the email address you entered is correct. Codes can take a
-      minute to arrive. You can request a new code from the verification screen. If it still doesn't arrive,
-      email us.</p>
+    <p>Check your spam or junk folder and that the email address is right. Codes can take a minute to arrive. On the
+      code screen, tap <strong>Resend code</strong> for a new one, or <strong>Use a different email</strong> if there
+      was a typo. If it still doesn't arrive, email us.</p>
 
-    <h3>How do I invite another caregiver?</h3>
-    <p>From your child's care circle, send an invitation to the caregiver's email address and choose what they
-      can access. They'll receive an email invitation to join. You can change or remove their access at any time.</p>
+    <h3 id="password">I forgot my password.</h3>
+    <p>On the sign-in screen, tap <strong>Forgot password?</strong>, enter your account email and tap
+      <strong>Send reset code</strong>. Enter the 6-digit code from the email and a new password, then tap
+      <strong>Reset password &amp; sign in</strong>. Your new password also works on the Krestrel sign-in page that
+      ChatGPT or Claude opens.</p>
 
-    <h3>How do I add labs, meals, medications, or appointments?</h3>
-    <p>Open your child's profile and use the relevant section.</p>
+    <h3 id="invite">How do I invite another caregiver?</h3>
+    <p>A primary caregiver opens <strong>Settings</strong>, then <strong>Invite</strong> under Circle. Enter the
+      person's email and choose <strong>Co-parent (full access)</strong> or <strong>Helper (limited)</strong>. For a
+      helper, switch on what they may do, such as log entries, see notes, lab results, the health log or appointments,
+      or connect AI apps. Tap <strong>Send invite</strong>. If the email can't be sent, use
+      <strong>Share link…</strong> and send it yourself.</p>
+    <p>To accept, they open the app and tap <strong>Have an invite? Enter it here</strong> (on the sign-in screen, or
+      in Settings if they already have an account), then paste the link or code. You can revoke a pending invite, and
+      change someone's permissions later by tapping their name under Circle in Settings.</p>
 
-    <h3>How do I export my data?</h3>
-    <p>Email <a class="mail" href="mailto:support@krestrel.com">support@krestrel.com</a> from your account's
-      email address and request an export. We'll verify the request and send you a copy of your data.</p>
+    <h3 id="logging">How do I log meals, labs, medicines and appointments?</h3>
+    <p>The tabs at the bottom of the app are <strong>Today</strong>, <strong>Diet</strong>,
+      <strong>Trackers</strong> and <strong>Settings</strong>.</p>
+    <ul>
+      <li><strong>Meals:</strong> Diet → <strong>Log a meal</strong> (or <strong>+ Log meal</strong> on Today). Pick
+        the meal type, search for each food, set the grams and tap <strong>Add</strong>, then
+        <strong>Save meal</strong>. Can't find a food? Tap <strong>Add custom food</strong>.</li>
+      <li><strong>Bottle feeds:</strong> Trackers → <strong>Feeding</strong> → <strong>Bottle</strong>, set the amount,
+        then <strong>Log bottle</strong>.</li>
+      <li><strong>Lab results:</strong> Today → <strong>Labs</strong> (or Trackers → Labs). Fill in
+        <strong>Add a lab result</strong> and tap <strong>Log result</strong>. To read a report instead, tap
+        <strong>Import lab results</strong> → <strong>Choose PDF</strong> or <strong>Choose CSV</strong>, check each
+        value, and save. Nothing is saved until you confirm.</li>
+      <li><strong>Medicines:</strong> Trackers → <strong>Medicine</strong> → <strong>+ Add</strong>, enter the name,
+        dose and how often, and tap <strong>Save</strong>. Each time you give a dose, tap <strong>Log dose</strong> on
+        that medicine.</li>
+      <li><strong>Appointments:</strong> Trackers → <strong>Appointments</strong>. Add the doctor or clinic under
+        Providers with <strong>+ Add provider</strong>, then open the provider to <strong>+ Add</strong> a visit or add
+        a question under <strong>Questions to ask</strong>.</li>
+    </ul>
+
+    <h3 id="export">How do I export my data?</h3>
+    <p>In <strong>Settings → Export history</strong>, choose the child (if you have more than one) and the range
+      (<strong>Last 30 days</strong>, <strong>Last 90 days</strong> or <strong>Everything</strong>), then tap
+      <strong>Email export</strong> and <strong>Send</strong>. We email two spreadsheets (CSV files) to your account's
+      email address: every entry you've logged, and a day-by-day summary. Names and notes are left out unless you turn
+      on <strong>Include names and notes</strong>. You can send up to two exports a day. For anything the export doesn't
+      cover, email <a class="mail" href="mailto:support@krestrel.com">support@krestrel.com</a> from your account's
+      address.</p>
 
     <h3 id="delete">How do I delete my account and data?</h3>
-    <p>In the app, go to <strong>Settings → Danger zone → Delete account</strong>. This permanently deletes your
-      caregiver account and the child records you own — profiles, growth, labs, medications, adverse events, food
-      logs, appointments, and notes. This cannot be undone. If you can't access the app, email us to
-      request deletion and we'll verify and complete it for you.</p>
+    <p>In the app, go to <strong>Settings → Danger zone → Delete account</strong>, type your email to confirm, and tap
+      <strong>Permanently delete account</strong>. This permanently deletes your caregiver account and the child records
+      you own — profiles, growth, labs, medications, adverse events, food logs, appointments, and notes. This cannot be
+      undone. If you can't access the app, email us to request deletion and we'll verify and complete it for you.</p>
 
-    <h3>Is my child's health data private?</h3>
-    <p>Yes. Your data is encrypted, isolated to your account, and never sold, advertised against, or used for
-      third-party tracking. Read the <a href="../privacy/">Privacy Policy</a> for details.</p>
+    <h3 id="privacy">Is my child's health data private?</h3>
+    <p>Yes. Your data is encrypted in transit and at rest by our hosting provider, and only your account and the
+      caregivers you invite can reach it. It's never sold, advertised against, or used for third-party tracking. It
+      isn't end-to-end encrypted: our systems process it to run features like totals, sharing and exports. Read the
+      <a href="../privacy/">Privacy Policy</a> for details.</p>
 
     <h3 id="ai-apps">Can I use ChatGPT or Claude with Krestrel?</h3>
     <p>Yes, if your family has AI apps turned on. You can ask questions about your logs ("how was protein this
