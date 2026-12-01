@@ -362,3 +362,12 @@ body.k :focus-visible, .k-header :focus-visible, .k-footer :focus-visible { outl
 /* AI sign-in page keeps its own narrower column; outline buttons need a visible edge. */
 .k-doc main.wrap.consent { max-width: 680px; }
 .k-doc .btn.secondary { border-color: var(--k-muted); }
+
+/* Support FAQ: each question and answer is its own block, divided by a rule, so it's clear where
+   one ends and the next begins. Question in ink, answer one step softer. */
+.k-doc .k-qa { margin-top: 18px; border-top: 1px solid var(--k-line); }
+.k-doc .k-qa-item { padding: 26px 0 22px; border-bottom: 1px solid var(--k-line); scroll-margin-top: 16px; }
+.k-doc .k-qa-item > h3 { margin: 0 0 10px; font-size: 20px; line-height: 1.3; color: var(--k-ink); scroll-margin-top: 16px; }
+.k-doc .k-qa-item > p, .k-doc .k-qa-item > ul, .k-doc .k-qa-item > ol { color: var(--k-muted); }
+.k-doc .k-qa-item > :last-child { margin-bottom: 0; }
+.k-doc .k-qa-item strong { color: var(--k-ink); }
