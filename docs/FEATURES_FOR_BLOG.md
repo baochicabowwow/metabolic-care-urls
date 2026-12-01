@@ -57,12 +57,12 @@ Start every post from `blog/_template/` (instructions are inside it). House rule
 
 | Feature | What it does | Parent problem | Post ideas | Target search | Screen | Anchor |
 |---|---|---|---|---|---|---|
-| Emergency / sick-day plan + ER letter | Plan, contacts, ER letter from profile, meds, limits, allergies; offline | Explaining a rare disease in the ER | *Building an emergency letter for a metabolic disorder* | emergency letter metabolic disorder ER | emergency | emergency |
+| Emergency / sick-day plan + emergency summary | Plan, contacts, a shareable summary from profile, meds, limits, allergies; offline | Explaining a rare disease to someone new in a hurry | *Building an emergency summary for a metabolic disorder* | emergency plan metabolic disorder | emergency | emergency |
 | Care circle + permissions | Primary/secondary roles; per-person permissions; invites by email/link | Grandparents and sitters logging safely | *Setting up a care team: who sees what* | share baby tracker with grandparents | circle | circle |
 | Multiple children | Switcher; per-child ranges | Siblings with the same condition | *Two kids, two diets, one app* | — | today | circle |
 | Claude & ChatGPT (MCP) | Per-child, per-area read/add; drafts for labs; activity log; family switch | Logging hands-free | (published: ai-meal-logging, claude-chatgpt-care-log); *Asking AI to summarise the week before clinic*; *Adding lab results from a PDF with Claude* | log meals with ChatGPT; Claude health app connector | ai / aiaccess | ai |
 | iPhone widgets | Time since last bottle/meal/diaper/dose; start tummy time | Glance without unlocking | *The 3am glance* | baby tracker widget iPhone | today | everyday |
-| Offline, dark mode, text size, units | Works without signal; comfort settings | Hospital basements; 3am | *Using Krestrel in hospital* | — | today | everyday |
+| Offline, dark mode, text size, units | Works without signal; comfort settings | Patchy signal; 3am | *Using Krestrel when the signal drops* | — | today | everyday |
 | Privacy | No ads, no third-party analytics; delete everything | Trusting an app with a child's health data | *What happens to your child's data in Krestrel* | private baby health tracker no ads | — | — |
 
 ## Not yet in the app (don't write as if they exist)
