@@ -143,15 +143,12 @@ body.k :focus-visible, .k-header :focus-visible, .k-footer :focus-visible { outl
 .k-pane-h { font-size: clamp(24px, 3vw, 34px); }
 .k-pane-shot { display: flex; justify-content: center; align-items: flex-start; height: 430px; overflow: hidden; background: var(--k-alt); border-radius: 26px; padding-top: 30px; }
 .k-pane-shot .k-phone { --k-pw: 260px; }
-.k-proof { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
-.k-proof h3 { margin: 0 0 4px; font-size: 20px; font-weight: 700; }
-.k-proof p { margin: 0; color: var(--k-muted); font-size: 15.5px; }
-.k-faq-wrap { padding-bottom: clamp(40px, 6vw, 72px); }
-.k-faq-wrap .k-h2 { margin-bottom: 20px; }
+.k-faq-wrap { padding-block: clamp(48px, 7vw, 88px) clamp(40px, 6vw, 72px); }
+.k-faq-wrap .k-h2 { margin: 0 0 20px; }
 @media (max-width: 860px) {
   .k-fan { height: 470px; }
   .k-hero .k-fan .k-phone { --k-pw: 200px; }
-  .k-pane, .k-proof { grid-template-columns: 1fr; }
+  .k-pane { grid-template-columns: 1fr; }
   .k-pane-shot { height: 360px; }
 }
 
