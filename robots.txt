@@ -2,7 +2,6 @@
 # Search engines and AI search/answer crawlers are welcome on the public pages.
 User-agent: *
 Allow: /
-Disallow: /blog/_template/
 
 User-agent: GPTBot
 Allow: /

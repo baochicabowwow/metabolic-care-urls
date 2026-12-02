@@ -34,9 +34,9 @@ Krestrel is a record-keeping tool, not medical advice. It never recommends diets
 
 ## Blog
 
-- [How I use Claude to log my child's meals in seconds](https://www.krestrel.com/blog/ai-meal-logging/)
+- [How I Use Claude and Chatgpt to manage my child's care](https://www.krestrel.com/blog/ai-meal-logging/)
+- [How to Ask Claude or ChatGPT About Your Child’s Care Log](https://www.krestrel.com/blog/claude-chatgpt-care-log/)
 - [Krestrel vs flok Health vs the Metabolic Diet App](https://www.krestrel.com/blog/krestrel-vs-flok-vs-metabolic-diet-app/)
-- [How to ask Claude or ChatGPT about your child's care log, safely](https://www.krestrel.com/blog/claude-chatgpt-care-log/)
-- [Why a 2am feed shouldn't count as tomorrow](https://www.krestrel.com/blog/day-start-hour/)
-- [Walking into the appointment prepared](https://www.krestrel.com/blog/appointment-management/)
-- [Counting protein (and lysine) without losing the plot](https://www.krestrel.com/blog/tracking-lysine/)
+- [Tracking Medicines Over 24 Hours: When Should the Day Start?](https://www.krestrel.com/blog/day-start-hour/)
+- [Walking Into the Appointment Prepared](https://www.krestrel.com/blog/appointment-management/)
+- [Counting Protein (and specific amino acids)](https://www.krestrel.com/blog/tracking-lysine/)
