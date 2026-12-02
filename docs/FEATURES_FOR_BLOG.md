@@ -4,7 +4,7 @@ Every user-facing feature in Krestrel 1.6.1, with the problem it solves for a pa
 the search phrase to aim for, the screenshot to use (`assets/screens/<name>.webp`) and the
 features-page anchor to link to (`/features/#<anchor>`).
 
-Start every post from `blog/_template/` (instructions are inside it). House rules:
+Start every post by copying `content/blog/_TEMPLATE.md` (instructions are inside it), then run `python3 tools/build.py`; see `content/README.md`. House rules:
 
 - **Answer first.** The Key takeaways box and the first paragraph must answer the question on
   their own; Google and AI search engines quote them.
@@ -15,8 +15,8 @@ Start every post from `blog/_template/` (instructions are inside it). House rule
   so it fits any protein-restricted diet. In the app, PDE is the released condition profile; PKU,
   MSUD, HCU, GA1 and IVA profiles are pending clinical review. Say "for families managing PKU…"
   rather than claiming condition-specific clinical features.
-- Link 2–3 related posts and one feature anchor; add the post to `blog/index.html`,
-  `sitemap.xml`, `llms.txt` and the `POSTS` list order on the homepage.
+- Link 2–3 related posts (the `related` setting) and one feature anchor. The build adds the post to
+  the blog index, `sitemap.xml` and `llms.txt` for you.
 
 ## Diet and protein (the core)
 

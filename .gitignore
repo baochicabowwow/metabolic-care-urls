@@ -1,0 +1,3 @@
+# Python cache from tools/build.py
+__pycache__/
+*.pyc

@@ -11,7 +11,7 @@ Support), the OAuth consent page for the AI connection, and the invite fallback 
 | Home | `/` | Marketing homepage: download, features, AI, FAQ. Uses `assets/site.css`. |
 | Features | `/features/` | One section per feature, with anchors (`#protein`, `#diet`, `#feeds`, `#labs`, `#growth`, `#meds`, `#appointments`, `#health-log`, `#emergency`, `#circle`, `#ai`, `#reports`, `#everyday`). |
 | Works with AI | `/ai/` | Claude & ChatGPT connector landing page. |
-| Blog | `/blog/` | Index + posts in `blog/<slug>/`. Copy `blog/_template/` to start a post. |
+| Blog | `/blog/` | Built from `content/blog/*.md` (one file per post). Copy `content/blog/_TEMPLATE.md` to start a post. |
 | Privacy Policy | `/privacy/` | App links here (`src/lib/legal.ts`). |
 | Terms of Use | `/terms/` | App links here. |
 | Support | `/support/` | App links here. Guides: `support/connect-claude/`, `support/connect-chatgpt/`. |
@@ -19,6 +19,29 @@ Support), the OAuth consent page for the AI connection, and the invite fallback 
 | Invite fallback | `/invite/accept/` | Universal-link fallback for caregiver invites. |
 
 Public URLs are on the `www.krestrel.com` custom domain (`CNAME`).
+
+## Writing and editing content
+
+The homepage, `/features/`, `/ai/` and the whole blog are **built from text files** in `content/`:
+- one Markdown file per blog post
+- one file each for the main pages
+
+Edit a file, then run:
+
+```
+python3 tools/build.py
+```
+
+It rewrites the generated pages, the post list in `sitemap.xml` and the Blog list in `llms.txt`.
+Commit the `.md` files together with the pages it changed. It needs only the Python that ships with
+macOS (3.9+). **Don't edit `index.html`, `features/`, `ai/` or `blog/` by hand**: the next build
+overwrites them. Full guide: [`content/README.md`](content/README.md).
+
+The build code is in `tools/kbuild/`:
+- `frontmatter.py` reads the settings block.
+- `markdown.py` converts the article text.
+- `common.py` holds the shared head, header and footer.
+- `pages.py` builds the main pages; `blog.py` builds the posts, the index, the sitemap and `llms.txt`.
 
 ## Two stylesheets — keep them separate
 
@@ -46,9 +69,9 @@ Names: `today`, `diet`, `feeds`, `labs`, `growth`, `emergency`, `circle`, `ai`, 
   `apple-itunes-app` Smart App Banner meta, and JSON-LD (`Organization`, `WebSite`,
   `MobileApplication`, `FAQPage`, `BreadcrumbList`, `BlogPosting`, `HowTo` as relevant).
 - Blog posts open with a **Key takeaways** box and use question-shaped H2s plus a visible FAQ that
-  matches the `FAQPage` JSON-LD. See `blog/_template/`.
+  matches the `FAQPage` JSON-LD. Both come from the post's FAQ section in `content/blog/<slug>.md`.
 - `llms.txt` summarises the product for AI assistants; `robots.txt` allows AI search crawlers.
-- When adding a page: add it to `sitemap.xml` (with `lastmod`), `llms.txt`, and the blog index.
+- Blog posts are added to `sitemap.xml`, `llms.txt` and the blog index automatically by the build. For any other new page, add it to `sitemap.xml` by hand.
 - Feature list for writing posts: `docs/FEATURES_FOR_BLOG.md`. AI-directory promotion:
   `docs/AI_PROMOTION.md`.
 - The App Store button is Apple's official badge: `assets/brand/app-store-badge-black.svg` on light
