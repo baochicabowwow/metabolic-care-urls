@@ -1,6 +1,6 @@
 ---
 title: Counting Protein (and specific amino acids) 
-description: A practical guide to tracking daily protein for a child on a protein- or amino-acid-restricted diet: per-kg protein ranges, weighing food, dietitian values, amino-acid estimates (such as lysine), and keeping a running total you can trust.
+description: A practical guide to tracking daily protein for a child on a protein- or amino-acid-restricted diet: per-kg protein ranges, weighing food, dietitian values, amino-acid estimates (such as lysine), and keeping a running total.
 summary: Treating the daily range as a budget, weighing what matters, where amino-acid estimates fit, and a history that never rewrites itself.
 category: Diet & protein
 author: Priya Raman
@@ -17,12 +17,12 @@ takeaways:
   - Track your dietitian’s daily protein range and keep a running balance through the day.
   - Weigh the foods, then enter them in the diet tab.
   - Krestrel tracks total protein and shows the amino acid you're interested in only as an estimate from your dietitian’s discretion.
-  - Nutrients are frozen onto each meal when you log it, so updating a food doesn't change past values.
+  - Values are kept for each meal when you log it, so updating a food doesn't change past values.
 related:
   - ai-meal-logging
   - day-start-hour
 ---
-Your metabolic clinic gives you a number: so many grams of protein a day, sometimes with a figure for a specific amino acid, such as lysine or phenylalanine, alongside it. On paper it's simple. In the kitchen, with a hungry toddler and a plate of five foods, it becomes the question you ask at every meal: how much is left today?
+Tracking diet is not an easy task. After talking to a handful of parents, we found that logging their child's daily diet was one of their biggest painpoints, especially tracking the amount of protein. Krestrel tries to make this easier for all of us. 
 
 Here are the habits that make that question easy to answer, and how Krestrel takes care of the arithmetic.
 
