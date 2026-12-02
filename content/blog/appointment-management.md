@@ -1,7 +1,7 @@
 ---
 title: Walking Into the Appointment Prepared
 description: A working system for managing a rare-disease care team: one record per provider and a question bank that carries forward between visits, and visit notes that stay findable.
-summary: One record per provider, questions that carry forward between visits, and visit notes you can still find six months later.
+summary: One record per provider and questions that carry forward between visits.
 category: Appointments
 # NOTE: placeholder byline. Replace with a real person before publishing,
 #       and don’t add clinical credentials unless the person holds them.
@@ -41,6 +41,7 @@ In Krestrel, questions are tied to a provider. A question you add in March stays
 ## 3. Capture the answer in the room
 
 - **Mark each question answered as it is answered**.
+- Record each answer in the answer field.
 - **Put anything that is not an answer to a question into the visit note** — the plan, dose changes, what to watch for, what triggers the next call.
 
 ## 4. Keep a log of your appointments and notes
