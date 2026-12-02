@@ -8,90 +8,76 @@ author_type: team
 author_schema_name: Krestrel
 author_schema_url: none
 published: 2026-08-26
-updated: 2026-11-28
-reading_time: 6
+updated: 2026-12-02
+byline_updated: 2 December 2026
+reading_time: 4
 thumbnail: feeds
 color: apricot
 mid_cta: Keep the running total in your pocket with Krestrel on iPhone and iPad.
 takeaways:
-  - Krestrel lets a care circle choose the hour a “day” starts, so a 2am feed stays with the day it belongs to.
-  - Daily totals (protein, feeds, sleep) regroup around that hour; every entry keeps its original timestamp.
-  - The setting is shared by the whole care circle so everyone sees the same total, and only a primary caregiver can change it.
-  - Changing it is reversible and never rewrites past data.
+  - Choose the hour your day starts, so a 2am feed counts toward the night it belongs to.
+  - Daily totals, the timeline, stats and reports all follow that hour; every entry keeps its original time.
+  - The setting is shared by the whole care circle, so everyone sees the same total; only a primary caregiver can change it.
+  - You can change it any time without losing or rewriting past data.
 related:
   - tracking-lysine
   - ai-meal-logging
 ---
-Ask any parent tracking a metabolic diet what breaks their numbers, and you will hear some version of the same story. The overnight feed. The 2am pump. The 3am bottle after a seizure. The medicine given at 11:58pm because that is when the alarm went off.
+If your child is fed overnight, midnight is a bad place to end a day. A 2am bottle or tube feed belongs to the night before, but most trackers count it toward tomorrow. Krestrel lets you choose the hour your day starts, so overnight feeds stay with the day they belong to.
 
-Every one of those is ordinary care. And in almost every tracking app, every one of them lands on the wrong day.
+## Why does midnight cause problems?
 
-## The midnight problem
+Most trackers start a new day at 00:00. That works for adults who sleep through midnight. A child fed overnight is on a feeding cycle that runs from one morning to the next, and your dietitian's [daily protein range](../tracking-lysine/) describes that cycle, not the calendar.
 
-Nutrient trackers were built for adults counting calories, and adults sleep through midnight. So the apps drew the line there: a day starts at 00:00 and ends at 23:59, and whatever you log inside that window is "today".
+When a 2am feed lands on the next calendar day:
 
-That assumption falls apart the moment a child is fed overnight. If your dietitian has set a protein range of so many grams per kilogram per day, that range describes a *feeding cycle* — the stretch of care that runs from one morning to the next. It does not describe the calendar. But a midnight reset splits one feeding cycle across two calendar days, and the damage runs in both directions:
+- **Last night looks low,** because the overnight feed is missing from it.
+- **Today looks high,** because the feed is counted before breakfast, so the protein you have left for the day is wrong.
+- **The trend chart shows a dip and a spike** that never happened, on the chart you may bring to clinic.
 
-- **Last night looks under.** The overnight feed you gave at 2am never got added to it, so the day reads as though your child ate less than they did.
-- **Today looks over.** That same feed is sitting in today's total before anyone has had breakfast, so the remaining allowance you plan the day around is already wrong.
-- **The trend chart lies twice.** One artificial dip, one artificial spike, on a chart you may be showing your metabolic team at the next appointment.
+The usual workarounds, like logging the feed in the morning with a made-up time or doing the subtraction in your head, only make the record less reliable.
 
-The usual workarounds are worse than the problem. Some parents log the overnight feed the next morning with a fudged timestamp, which corrupts the timing data that makes a feeding log useful in the first place. Some keep a paper sheet alongside the app. Most just learn to mentally subtract, every single day, forever.
+## How do I change when the day starts?
 
-> **The fix is not clever maths. It is admitting that midnight is a setting, not a law.**
+In **Settings → Day start**, choose any hour from midnight to 11pm. Choose 7am and your day runs from 7am to 7am, so a 2am feed counts toward the day that began the previous morning.
 
-## Day start: move the boundary to where your day actually begins
+The setting applies everywhere Krestrel counts a day:
 
-Krestrel lets a care circle decide when a day begins. In **Settings → Day start**, pick any hour from midnight through 11pm. Choose 7am and Krestrel's day runs 7am to 7am. A feed at 2am is counted toward the day that started the previous morning — because that is the day it belongs to.
+- **Today's totals:** protein, and any amino-acid estimates under it
+- **The timeline and day calendar:** the overnight feed shows at the end of last night, where you remember giving it
+- **Daily stats:** feeds, diapers, sleep, medicines and pumping
+- **Reports and trend charts:** so what you show your clinic matches what you saw that morning
 
-That single setting reaches every surface where a "day" is a unit:
+The day start belongs to the care circle, not to one phone. A grandparent on the evening shift, a co-parent doing night feeds and a night nurse all see the same day and the same running total. Only a primary caregiver can change it.
 
-- **Today's nutrient totals** — the protein gauge (and any amino-acid estimates under it) you check before deciding what to serve next.
-- **The timeline and day calendar** — the overnight feed appears at the bottom of last night, where you remember giving it, instead of orphaned at the top of a new screen.
-- **Daily care stats** — feeds, diapers, sleep, medicines, pumping sessions.
-- **The analytics trend chart and reports** — the multi-day intake chart buckets meals by your day boundary, so the chart you export for the clinic agrees with the gauge you looked at that morning.
+## Will changing it affect my past data?
 
-One of the quieter details matters as much as the setting itself: the boundary is stored on the *care circle*, not on a phone. A grandparent doing the evening shift, a co-parent on a night feed, and a night nurse all see the same day, the same running total, and the same remaining allowance. There is no version of the day that only one caregiver's device believes in.
+No. Every meal, feed and dose keeps the exact time it was logged. The day start only changes how those entries are grouped into days, so you can change it, look back at last week, and change it again without losing anything.
 
-## Your history is regrouped, never rewritten
+It also handles the awkward cases. "7am" means 7am where each caregiver is, so totals still add up when someone is in another time zone, and switching to or from daylight saving time doesn't create a missing or doubled day.
 
-Changing the day start does not touch a single stored record. Every meal, feed and dose keeps the exact timestamp it was logged with; the day boundary only decides how those timestamps are grouped into days. Set it, look at last week, and change it back — nothing is lost either way.
+## Which hour should I choose?
 
-Two details we sweated so you do not have to:
+Pick the hour your household's day really begins:
 
-- **Local time, honestly.** "7am" means 7am where the caregiver is standing. Totals are computed against real instants, so a circle spanning time zones — a parent travelling, a relative helping from abroad — still adds up.
-- **Daylight saving does not skip a day.** The day stepper walks calendar days rather than subtracting 24 hours of milliseconds, which is exactly the bug that makes other trackers show a duplicated or missing day twice a year, right at the boundary hour.
-
-## Choosing your hour
-
-There is no correct answer, only your household's. A few patterns we see:
-
-- **Midnight (the default).** Fine if nobody is fed overnight, and it matches how a food diary on paper works.
-- **6am–8am.** The most common choice for families doing overnight tube or bottle feeds. Set it to the hour the household genuinely gets up.
-- **The hour of the first scheduled feed.** If care runs on a fixed schedule — common with pump feeds and timed medication — anchoring the day to the first feed of the cycle makes every day directly comparable to the last.
-- **Match the clinic.** If your metabolic team counts a day in a particular way for a food record or a 24-hour collection, match them. Then the numbers you bring to the appointment need no translation.
-
-That last one is the real payoff. A daily nutrient total is only worth recording if someone can act on it, and the person acting on it is usually your dietitian. A record where every day includes the whole feeding cycle it was meant to include is a record you can hand over without a caveat.
-
-## Small setting, honest numbers
-
-Day start is one horizontal row of hour chips in Settings. It takes about three seconds to change. But it is the difference between an app that fits the way you already care for your child and one that asks you to do arithmetic at 2am to correct its assumptions.
-
-Krestrel is a record-keeping tool, not medical advice — it does not recommend diets, restrictions or amounts. What it can do is make sure that the day it shows you is the day you actually lived.
+- **Midnight (the default)** works if nobody is fed overnight.
+- **6am to 8am** is the most common choice for families with overnight tube or bottle feeds.
+- **The time of the first scheduled feed** makes every day directly comparable if care runs on a fixed schedule.
+- **Your clinic's definition of a day,** if your metabolic team counts days a particular way for food records or 24-hour collections. Then your numbers need no translating at appointments.
 
 > [!warning]
-> **Always confirm nutrient values and your child's dietary plan with your metabolic dietitian and care team.** Reference values in Krestrel come from public food-composition tables (USDA FoodData Central and others) and may not match specific products.
+> **Krestrel is a record-keeping tool, not medical advice.** It doesn't recommend diets or amounts. Confirm nutrient values and your child's plan with your metabolic dietitian and care team.
 
 ## Frequently asked questions
 
 ### Does a 2am feed count toward yesterday or today?
 
-That is your choice. With a 7am day start, a 2am feed belongs to the day that began the previous morning. With the midnight default, it starts a new day.
+It's your choice. With a 7am day start, a 2am feed counts toward the day that began the previous morning. With the midnight default, it starts a new day.
 
 ### Can each caregiver set their own day start?
 
-No, and deliberately so. The setting belongs to the care circle so that everyone looking at today's total is looking at the same total. Only a circle primary can change it.
+No. The setting belongs to the care circle, so everyone sees the same total for the same day. Only a primary caregiver can change it.
 
 ### Will changing it break my past data?
 
-No. Entries keep their original timestamps; only the grouping changes, and it is reversible.
+No. Entries keep their original times; only the grouping into days changes, and you can change it back at any time.
