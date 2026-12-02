@@ -1,8 +1,8 @@
 ---
 title: Counting Protein (and specific amino acids) 
-description: A practical guide to tracking daily protein for a child on a protein- or lysine-restricted diet: per-kg protein ranges, weighing food, dietitian values, lysine estimates, and keeping a running total you can trust.
+description: A practical guide to tracking daily protein for a child on a protein- or amino-acid-restricted diet: per-kg protein ranges, weighing food, dietitian values, amino-acid estimates (such as lysine), and keeping a running total you can trust.
 summary: Treating the daily range as a budget, weighing what matters, where amino-acid estimates fit, and a history that never rewrites itself.
-category: Diet & protein.
+category: Diet & protein
 author: Priya Raman
 author_type: person
 author_role: Community
@@ -14,15 +14,15 @@ thumbnail: diet
 color: coral
 mid_cta: Keep the running total in your pocket with Krestrel on iPhone and iPad.
 takeaways:
-  - Think of the protein range as a daily budget, and check the running total before the next food.
-  - Weigh foods with real protein in grams; save servings for staples and don't fuss over near-zero foods.
-  - Krestrel tracks total protein and shows lysine as an estimate from your dietitian's factor.
-  - Each meal keeps the protein it was logged with, so correcting a food never changes past days.
+  - Track your dietitian’s daily protein range and keep a running balance through the day.
+  - Weigh the foods, then enter them in the diet tab.
+  - Krestrel tracks total protein and shows the amino acid you're interested in only as an estimate from your dietitian’s discretion.
+  - Nutrients are frozen onto each meal when you log it, so updating a food doesn't change past values.
 related:
   - ai-meal-logging
   - day-start-hour
 ---
-Your metabolic clinic gives you a number: so many grams of protein a day, sometimes with a lysine figure alongside it. On paper it's simple. In the kitchen, with a hungry toddler and a plate of five foods, it becomes the question you ask at every meal: how much is left today?
+Your metabolic clinic gives you a number: so many grams of protein a day, sometimes with a figure for a specific amino acid, such as lysine or phenylalanine, alongside it. On paper it's simple. In the kitchen, with a hungry toddler and a plate of five foods, it becomes the question you ask at every meal: how much is left today?
 
 Here are the habits that make that question easy to answer, and how Krestrel takes care of the arithmetic.
 
@@ -48,11 +48,11 @@ Krestrel starts you with a shared food list from public food-composition tables,
 
 If the bread you buy doesn't match the reference value, correct it for your family only. Corrections never rewrite the past: Krestrel saves the protein on each meal when you log it, so fixing a food today changes the meals you log from now on, not last month's chart.
 
-## Where does lysine fit?
+## Where do specific amino acids fit?
 
-Many families are asked to count protein day to day, with lysine worked out from it. Counting lysine food by food is hard to keep up, and lysine data for many foods is patchy.
+Many families are asked to count protein day to day, with the amino acid their dietitian cares about, such as lysine, phenylalanine or leucine, worked out from it. Counting an amino acid food by food is hard to keep up, and the data for many foods is patchy.
 
-So Krestrel tracks protein and shows lysine as an estimate. If your dietitian gives you a factor (milligrams of lysine per gram of protein), you'll see a line like "≈ 640 mg lysine (estimate)" under the day's protein. It has no limit of its own and is only as accurate as the factor. Lysine limits saved before version 1.4 stay in your child's history.
+So Krestrel tracks protein and shows the amino acid as an estimate. If your dietitian gives you a factor (milligrams of the amino acid per gram of protein), you'll see a line like "≈ 640 mg lysine (estimate)" under the day's protein. It has no limit of its own and is only as accurate as the factor. Amino-acid limits saved before version 1.4 stay in your child's history.
 
 ## When should I log?
 
@@ -81,6 +81,6 @@ Only the ones with meaningful protein. For very low-protein foods, a saved servi
 
 Nothing. Each meal keeps the protein it was logged with, so a correction only affects meals you log afterwards.
 
-### Does Krestrel still show lysine?
+### Does Krestrel show specific amino acids like lysine?
 
-Yes, as an estimate from your dietitian's factor, shown under the day's protein with no limit attached. Lysine limits saved before version 1.4 stay in your child's history.
+Yes, as an estimate from your dietitian's factor, shown under the day's protein with no limit attached. Amino-acid limits saved before version 1.4 stay in your child's history.

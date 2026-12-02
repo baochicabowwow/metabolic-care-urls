@@ -39,4 +39,4 @@ Krestrel is a record-keeping tool, not medical advice. It never recommends diets
 - [Krestrel vs flok Health vs the Metabolic Diet App](https://www.krestrel.com/blog/krestrel-vs-flok-vs-metabolic-diet-app/)
 - [Why a 2am Feed Shouldn’t Count as Tomorrow](https://www.krestrel.com/blog/day-start-hour/)
 - [Walking Into the Appointment Prepared](https://www.krestrel.com/blog/appointment-management/)
-- [Counting Protein (and Lysine) Without Losing the Plot](https://www.krestrel.com/blog/tracking-lysine/)
+- [Counting Protein (and specific amino acids)](https://www.krestrel.com/blog/tracking-lysine/)
