@@ -29,7 +29,7 @@
   <meta name="twitter:description" content="A practical guide to tracking daily protein for a child on a protein- or lysine-restricted diet: per-kg protein ranges, weighing food, dietitian values, lysine estimates, and keeping a running total you can trust." />
   <meta name="twitter:image" content="https://www.krestrel.com/assets/og/tracking-lysine.png" />
   <meta property="article:published_time" content="2026-08-12" />
-  <meta property="article:modified_time" content="2026-11-28" />
+  <meta property="article:modified_time" content="2026-12-02" />
   <meta property="article:section" content="Diet &amp; protein" />
 <script type="application/ld+json">
 {
@@ -38,7 +38,7 @@
   "headline": "Counting Protein (and Lysine) Without Losing the Plot",
   "description": "A practical guide to tracking daily protein for a child on a protein- or lysine-restricted diet: per-kg protein ranges, weighing food, dietitian values, lysine estimates, and keeping a running total you can trust.",
   "datePublished": "2026-08-12",
-  "dateModified": "2026-11-28",
+  "dateModified": "2026-12-02",
   "inLanguage": "en",
   "author": {
     "@type": "Person",
@@ -97,26 +97,26 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How is a daily protein range set for a child?",
+      "name": "How is a daily protein range set?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Metabolic teams commonly give a minimum and a maximum in grams of protein, often per kilogram of body weight, so the allowance grows as the child grows. Krestrel takes a minimum, a maximum or both, per kilogram or per day, and works a per-kilogram range out against the most recent recorded weight. Your dietitian sets the numbers; the app only does the arithmetic."
+        "text": "Your metabolic dietitian usually gives a minimum and a maximum in grams of protein, often per kilogram of body weight. Krestrel takes a minimum, a maximum or both, per kilogram or per day, and works out today's numbers from your child's latest weight. Your dietitian sets the range; the app does the arithmetic."
       }
     },
     {
       "@type": "Question",
-      "name": "Do I have to weigh every food to track protein?",
+      "name": "Do I have to weigh every food?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For the foods that carry most of the protein, yes — a kitchen scale in grams is far more reliable than cups or spoons. For very low-protein foods, a saved named serving is usually close enough. Krestrel stores nutrient values per 100 g and scales them to whatever weight you enter."
+        "text": "Only the ones with meaningful protein. For very low-protein foods, a saved serving is close enough. Krestrel stores values per 100 g and scales them to the weight you enter."
       }
     },
     {
       "@type": "Question",
-      "name": "What happens to my old logs if I correct a food's protein value?",
+      "name": "What happens to past days if I correct a food's protein value?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nothing. Krestrel snapshots the calculated nutrients onto each meal item at the moment you log it, so correcting a food later changes future meals only. Yesterday's total stays exactly what you saw yesterday."
+        "text": "Nothing. Each meal keeps the protein it was logged with, so a correction only affects meals you log afterwards."
       }
     },
     {
@@ -124,7 +124,7 @@
       "name": "Does Krestrel still show lysine?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, as an estimate. Since version 1.4 Krestrel tracks total protein against your dietitian's range. If your dietitian gives you a factor (milligrams of lysine per gram of protein), the app shows a line such as ≈ 640 mg lysine (estimate) under the day's protein. No limit is attached to it. Lysine limits saved before 1.4 are kept as history."
+        "text": "Yes, as an estimate from your dietitian's factor, shown under the day's protein with no limit attached. Lysine limits saved before version 1.4 stay in your child's history."
       }
     }
   ]
@@ -144,61 +144,43 @@
   <article>
     <nav aria-label="Breadcrumb"><ol class="k-crumbs"><li><a href="../../">Home</a></li><li><a href="../">Blog</a></li><li aria-current="page">Diet &amp; protein</li></ol></nav>
     <h1>Counting Protein (and Lysine) Without Losing the Plot</h1>
-    <p class="updated">By <strong>Priya Raman</strong>, Community · Published 12 August 2026 · Updated 23 October 2026 for Krestrel 1.4 · 7 min read</p>
-    <aside class="k-takeaways" aria-labelledby="tldr"><h2 id="tldr">Key takeaways</h2><ul><li>Treat your dietitian’s daily protein range as a budget and keep a running balance through the day.</li><li>Weigh the foods that carry most of the protein; saved servings are close enough for very low-protein foods.</li><li>Since version 1.4, Krestrel tracks total protein and shows lysine only as an estimate from your dietitian’s factor.</li><li>Nutrients are frozen onto each meal when you log it, so correcting a food never changes past days.</li></ul></aside>
-    <p>Nobody hands you a manual for this. You come home from the metabolic clinic with a number — so many grams of protein per kilogram per day, sometimes with a lysine figure alongside it — and a printed list of foods, and somewhere between the car park and the kitchen it stops being a number and becomes every single meal, forever.</p>
-    <p>I want to talk about the ordinary mechanics of it. Not the science; your team owns that. The mechanics. The bit where it's 5pm, one child is crying, the other is asking for toast, and you need to know whether toast is a yes.</p>
-    <h2>The number is a budget, not a rule</h2>
-    <p>The most useful reframe I ever got was from another parent in a support group, not from a professional. She said: stop thinking of it as a restriction and start thinking of it as a budget. You've got so much to spend today. You can spend it early on something your child loves, and eat leaner later. You can save some in case dinner goes sideways. What you cannot do is spend it twice.</p>
-    <p>That framing changes what you need from a tracker. You don't need a diary you fill in at bedtime and file away. You need a <strong>running balance</strong> — the same way you'd check a bank account before buying something. How much is left, right now, before I say yes to the toast.</p>
-    <div class="callout"><strong>What "left" actually means.</strong> If your protein range is set per kilogram, the day's allowance is that per-kilo figure multiplied by your child's current weight. Log a new weight and tomorrow's allowance moves with it. That is a small thing that saves a recurring, awful chore: recalculating by hand every time your child grows. Krestrel shows the grams left today against the maximum and, if your dietitian also set a minimum, how much is still needed to reach it.</div>
-    <h2>Weigh the things that matter, estimate the rest</h2>
-    <p>Early on I weighed everything, including a single grape, and I burned out inside a month. The version that survived contact with real life is coarser:</p>
+    <p class="updated">By <strong>Priya Raman</strong>, Community · Published 12 August 2026 · Updated 2 December 2026 · 4 min read</p>
+    <aside class="k-takeaways" aria-labelledby="tldr"><h2 id="tldr">Key takeaways</h2><ul><li>Think of the protein range as a daily budget, and check the running total before the next food.</li><li>Weigh foods with real protein in grams; save servings for staples and don't fuss over near-zero foods.</li><li>Krestrel tracks total protein and shows lysine as an estimate from your dietitian's factor.</li><li>Each meal keeps the protein it was logged with, so correcting a food never changes past days.</li></ul></aside>
+    <p>Your metabolic clinic gives you a number: so many grams of protein a day, sometimes with a lysine figure alongside it. On paper it's simple. In the kitchen, with a hungry toddler and a plate of five foods, it becomes the question you ask at every meal: how much is left today?</p>
+    <p>Here are the habits that make that question easy to answer, and how Krestrel takes care of the arithmetic.</p>
+    <h2>How should I think about my child's protein range?</h2>
+    <p>Think of it as a budget for the day, not a test you pass or fail. You can spend some early on a food your child loves and go lighter later, or keep some back in case dinner goes sideways. What matters is knowing the balance before you say yes to the next thing.</p>
+    <p>That's why Krestrel shows a running total on the Today screen instead of a diary you fill in at bedtime. If your range is set per kilogram, Krestrel multiplies it by your child's latest weight, so the allowance moves as they grow and you never redo the math by hand.</p>
+    <h2>Do I have to weigh everything?</h2>
+    <p>No. Weigh the foods that carry real protein, and relax about the rest.</p>
     <ul>
-      <li><strong>Weigh, in grams, anything that carries real protein.</strong> Bread, pasta, dairy, legumes, meat, the special low-protein products. A cheap digital scale is the single best purchase you'll make. Cups and spoons vary enormously; grams don't.</li>
-      <li><strong>Save a named serving for the things you make constantly.</strong> "One slice of the loaf we always buy" is a weight you measure once and then reuse. Krestrel lets you save servings on a food, so the everyday staples become a tap instead of a weighing.</li>
-      <li><strong>Don't sweat the near-zero foods.</strong> Precision on something that contributes almost nothing buys you nothing and costs you the will to keep going.</li>
+      <li><strong>Weigh in grams</strong> anything with meaningful protein: bread, pasta, dairy, beans, meat and specialty low-protein products. A cheap digital kitchen scale is the best thing you can buy for this.</li>
+      <li><strong>Save a serving</strong> for foods you make all the time, like "one slice of our usual bread". Weigh it once, then log it with a tap.</li>
+      <li><strong>Don't fuss over near-zero foods.</strong> Weighing a single grape costs you energy and changes nothing.</li>
     </ul>
-    <p>Consistency beats accuracy here, and by a wide margin. A log where every day was measured the same slightly-imperfect way still shows your dietitian a real trend. A log that's meticulous on good days and blank on hard ones shows nothing at all, because the hard days are exactly the ones worth looking at.</p>
+    <p>Consistency matters more than perfection. A log kept the same slightly imperfect way every day still shows your dietitian a real trend. A log that's perfect on good days and empty on hard ones doesn't.</p>
     <div class="k-inline-cta"><img src="../../assets/brand/web-icon-512.png" alt="" width="44" height="44" /><p>Keep the running total in your pocket with Krestrel on iPhone and iPad.</p><a class="k-store" href="https://apps.apple.com/us/app/krestrel/id6784455861" data-store-url><picture><source srcset="../../assets/brand/app-store-badge-white.svg" media="(prefers-color-scheme: dark)" /><img src="../../assets/brand/app-store-badge-black.svg" width="150" height="50" alt="Download on the App Store" /></picture></a></div>
-    <h2>Get your dietitian's numbers into the app, once</h2>
-    <p>Most families are handed a spreadsheet or a printed table of food values by their clinic, often specific to the products available where you live. Retyping that at 11pm is how mistakes get in. Krestrel starts you with a shared food list drawn from public food-composition tables — one entry per food, with a raw or cooked choice underneath — and takes a CSV import for the rest, so the protein values you actually use become the values the app calculates from. (The importer keeps protein and energy; amino-acid columns are skipped, and the preview tells you so.)</p>
-    <p>Two things worth knowing about how those values are stored:</p>
-    <ul>
-      <li><strong>You can override a value for your circle only.</strong> If the brand of bread you buy differs from the reference figure, you correct it for your family without touching anyone else's food list. The app flags a value you've overridden so you can see at a glance which numbers are yours.</li>
-      <li><strong>Corrections don't rewrite history.</strong> This is the detail I'd most want a new family to know. When you log a meal, Krestrel calculates the protein at that moment and stores the result on the meal itself. Discovering next March that a food's value was wrong will change what you log from March onward — it will not silently redraw last autumn's chart. Your history stays a record of what you recorded, which is the only thing that makes it worth showing anyone.</li>
-    </ul>
-    <h2>Where lysine fits now</h2>
-    <p>If your child's diet is about lysine, you may wonder why the app leads with protein. It's because that's how many families are asked to run it day to day: count protein in grams, and the lysine figure is worked out from it. Counting lysine food by food was hard to keep up, and the lysine data for many foods is patchy.</p>
-    <ul>
-      <li><strong>Lysine is an estimate, not a second budget.</strong> If your dietitian gives you a factor — so many milligrams of lysine per gram of protein — Krestrel shows a line like "≈ 640 mg lysine (estimate)" under the day's protein. No limit is attached to it, and it is only as good as the factor. Your dietitian stays the authority on it.</li>
-      <li><strong>Your old limits aren't thrown away.</strong> Lysine limits saved before version 1.4 stay in the child's history, and the emergency letter keeps listing them until you switch. A one-time "Switch to protein" screen walks you through entering the protein range instead.</li>
-    </ul>
-    <h2>Log at the table, not at bedtime</h2>
-    <p>Every parent I know who kept this up long-term logs in the moment. Not because they're more organised — because memory at 10pm is a liar, and a total you reconstructed from memory can't be used to make a decision you already made hours ago.</p>
-    <p>The friction is the enemy. Favourites and recently-used foods sitting in a quick-add strip; a partner or a grandparent able to log from their own phone into the same shared record; the running total updating as you go. Those are not conveniences, they're the difference between a log that survives a stomach bug and one that doesn't.</p>
-    <p>And if you're feeding overnight, make sure your tracker agrees with you about when a day ends — otherwise a 2am feed quietly lands on tomorrow's budget. We wrote about that separately in <a href="../day-start-hour/">Why a 2am Feed Shouldn't Count as Tomorrow</a>.</p>
-    <h2>What to do about the day you go over</h2>
-    <p>You will go over. A birthday party, a mislabelled packet, a grandparent being kind. The instinct is to delete the entry, or to not log the day at all, because the number feels like a grade.</p>
-    <p>Log it anyway. A logged over-target day with a note saying what happened is genuinely useful information for your care team — it's a data point with a cause attached. A missing day is just a hole, and holes are where anxiety grows. Write the note. Move on. Tomorrow has its own budget.</p>
-    <h2>What I'd tell myself at the start</h2>
-    <ul>
-      <li>Buy the gram scale on day one.</li>
-      <li>Ask your dietitian for their food values as a file, not a printout.</li>
-      <li>Log at the table, in the moment, imperfectly.</li>
-      <li>Never delete a bad day.</li>
-      <li>Let the app do the multiplication. You have enough to carry.</li>
-    </ul>
-    <div class="callout warn"><strong>Krestrel is a record-keeping tool, not medical advice.</strong> It does not recommend diets, restrictions or amounts. Reference nutrient values come from public food-composition tables (USDA FoodData Central and others) and may not match specific products, and amino-acid figures are estimates — always confirm values and your child's dietary plan with your metabolic dietitian and care team.</div>
+    <h2>How do I get my dietitian's food values into the app?</h2>
+    <p>Krestrel starts you with a shared food list from public food-composition tables, with one entry per food and a raw or cooked choice. If your clinic gave you its own list, import it from a CSV file instead of retyping it late at night. The import brings in protein and energy.</p>
+    <p>If the bread you buy doesn't match the reference value, correct it for your family only. Corrections never rewrite the past: Krestrel saves the protein on each meal when you log it, so fixing a food today changes the meals you log from now on, not last month's chart.</p>
+    <h2>Where does lysine fit?</h2>
+    <p>Many families are asked to count protein day to day, with lysine worked out from it. Counting lysine food by food is hard to keep up, and lysine data for many foods is patchy.</p>
+    <p>So Krestrel tracks protein and shows lysine as an estimate. If your dietitian gives you a factor (milligrams of lysine per gram of protein), you'll see a line like "≈ 640 mg lysine (estimate)" under the day's protein. It has no limit of its own and is only as accurate as the factor. Lysine limits saved before version 1.4 stay in your child's history.</p>
+    <h2>When should I log?</h2>
+    <p>At the table, as it happens. A total pieced together at 10pm can't help with a decision you made at lunch.</p>
+    <p>Make it quick: favorite and recent foods are one tap away, and a partner or grandparent can log from their own phone into the same record. You can also just tell Claude or ChatGPT what your child ate (<a href="../ai-meal-logging/">here's how</a>). If you feed overnight, set your day start so a 2am feed counts toward the right day (<a href="../day-start-hour/">why that matters</a>).</p>
+    <h2>What if we go over?</h2>
+    <p>Sooner or later you will: a birthday party, a mislabeled packet, a generous grandparent. Log it anyway, with a short note about what happened. A day over the range with a reason attached is useful to your care team. A missing day is just a gap.</p>
+    <div class="callout warn"><strong>Krestrel is a record-keeping tool, not medical advice.</strong> It doesn't recommend diets or amounts. Reference values come from public food-composition tables and may not match specific products, and amino-acid figures are estimates. Confirm values and your child's plan with your metabolic dietitian.</div>
     <h2 id="faq">Frequently asked questions</h2>
-    <h3>How is a daily protein range set for a child?</h3>
-    <p>Metabolic teams commonly give a minimum and a maximum in grams of protein, often per kilogram of body weight, so the allowance grows as the child grows. Krestrel takes a minimum, a maximum or both, per kilogram or per day, and works a per-kilogram range out against the most recent recorded weight. Your dietitian sets the numbers; the app only does the arithmetic.</p>
-    <h3>Do I have to weigh every food to track protein?</h3>
-    <p>For the foods that carry most of the protein, yes — a kitchen scale in grams is far more reliable than cups or spoons. For very low-protein foods, a saved named serving is usually close enough. Krestrel stores nutrient values per 100 g and scales them to whatever weight you enter.</p>
-    <h3>What happens to my old logs if I correct a food's protein value?</h3>
-    <p>Nothing. Krestrel snapshots the calculated nutrients onto each meal item at the moment you log it, so correcting a food later changes future meals only. Yesterday's total stays exactly what you saw yesterday.</p>
+    <h3>How is a daily protein range set?</h3>
+    <p>Your metabolic dietitian usually gives a minimum and a maximum in grams of protein, often per kilogram of body weight. Krestrel takes a minimum, a maximum or both, per kilogram or per day, and works out today's numbers from your child's latest weight. Your dietitian sets the range; the app does the arithmetic.</p>
+    <h3>Do I have to weigh every food?</h3>
+    <p>Only the ones with meaningful protein. For very low-protein foods, a saved serving is close enough. Krestrel stores values per 100 g and scales them to the weight you enter.</p>
+    <h3>What happens to past days if I correct a food's protein value?</h3>
+    <p>Nothing. Each meal keeps the protein it was logged with, so a correction only affects meals you log afterwards.</p>
     <h3>Does Krestrel still show lysine?</h3>
-    <p>Yes, as an estimate. Since version 1.4 Krestrel tracks total protein against your dietitian's range. If your dietitian gives you a factor (milligrams of lysine per gram of protein), the app shows a line such as ≈ 640 mg lysine (estimate) under the day's protein. No limit is attached to it. Lysine limits saved before 1.4 are kept as history.</p>
+    <p>Yes, as an estimate from your dietitian's factor, shown under the day's protein with no limit attached. Lysine limits saved before version 1.4 stay in your child's history.</p>
     <div class="k-inline-cta"><img src="../../assets/brand/web-icon-512.png" alt="" width="44" height="44" /><p>Krestrel keeps the protein total, formula, labs and the whole care log in one place.</p><a class="k-store" href="https://apps.apple.com/us/app/krestrel/id6784455861" data-store-url><picture><source srcset="../../assets/brand/app-store-badge-white.svg" media="(prefers-color-scheme: dark)" /><img src="../../assets/brand/app-store-badge-black.svg" width="150" height="50" alt="Download on the App Store" /></picture></a></div>
     <section class="k-related" aria-labelledby="rel"><h2 id="rel">Keep reading</h2><ul class="k-posts"><li class="k-post"><a class="k-thumb t-lilac" href="../../blog/ai-meal-logging/" tabindex="-1" aria-hidden="true"><div class="k-phone"><picture><source srcset="../../assets/screens/ai-dark.webp" media="(prefers-color-scheme: dark)" /><img src="../../assets/screens/ai.webp" width="786" height="1702" alt="" loading="lazy" decoding="async" /></picture></div></a>
 <div class="k-body"><span class="k-cat">AI &amp; connectors</span><h3><a href="../../blog/ai-meal-logging/">How I Use Claude to Log My Child’s Meals in Seconds</a></h3><p>Describe the plate in plain words; Claude finds each food in Krestrel, logs the meal, and tells you what’s left of today’s protein range.</p><span class="k-when">28 November 2026 · 7 min read</span></div></li><li class="k-post"><a class="k-thumb t-apricot" href="../../blog/day-start-hour/" tabindex="-1" aria-hidden="true"><div class="k-phone"><picture><source srcset="../../assets/screens/feeds-dark.webp" media="(prefers-color-scheme: dark)" /><img src="../../assets/screens/feeds.webp" width="786" height="1702" alt="" loading="lazy" decoding="async" /></picture></div></a>
