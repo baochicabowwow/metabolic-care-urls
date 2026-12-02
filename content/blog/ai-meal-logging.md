@@ -1,37 +1,37 @@
 ---
-title: How I Use Claude to Log My Child’s Meals in Seconds
-seo_title: How I Use Claude to Log Meals on a Metabolic Diet | Krestrel
+title: How I Use Claude and Chatgpt to manage my child's care
+seo_title: How I Use Claude and Chatgpt to Manage my Child's care | Krestrel
 description: How a parent logs a child’s meals on a protein-restricted metabolic diet by telling Claude what they ate: how Krestrel matches foods, flags estimates and keeps the running protein total.
-summary: Describe the plate in plain words; Claude finds each food in Krestrel, logs the meal, and tells you what’s left of today’s protein range.
+summary: Managing a child's care is hard. AI is perfect for managing labs results, meal logging, bottles, and medications. Claude helps log each food quickly in Krestrel, logs the meal, and tells me what's left of today’s protein range.
 category: AI & connectors
-# NOTE: placeholder byline. Replace with a real person before publishing,
-#       and don’t add clinical credentials unless the person holds them.
-author: Krestrel’s founder
-author_schema_name: Krestrel founder
+author: Anthony
+author_schema_name: Anthony
 author_type: person
-published: 2026-11-28
+published: 2026-12-01
 reading_time: 7
 thumbnail: ai
 color: lilac
 order: 1
 takeaways:
-  - Tell Claude what your child ate in plain words; it finds each food in your Krestrel food list and logs the meal.
+  - The connector in Chatgpt and Claude allows you to talk to the Krestrel app using plain english. 
+  - It can be used to summarize medications, daily diet, and medications that can be sent to your provider team. 
+  - Tell Claude what your child ate in plain words then it'll find each food in your Krestrel food list and logs the meal.
   - It only logs foods it’s sure about, asks when a name is ambiguous, and says which amounts it estimated.
   - The meal counts toward today’s protein right away, and you can change or delete it in the app.
   - Claude can’t change protein ranges, formula, medicines or doses, and you choose exactly what it can see.
 related:
   - claude-chatgpt-care-log
   - tracking-lysine
-howto_name: Log a meal in Krestrel by telling Claude what your child ate
+howto_name: Log a meal in Krestrel by telling Claude and Chatgpt what your child ate
 howto_steps:
   - text: Connect Krestrel to Claude and give it Read & add access to your child’s diet.
   - text: Tell Claude what your child ate, with grams where you weighed food and the meal and time.
   - text: Claude finds each food in your Krestrel food list, logs the meal and says which amounts it estimated.
   - text: Check the meal in the Krestrel app and adjust any amount if needed.
 ---
-I built Krestrel because our kitchen had a notebook, a calculator, a kitchen scale and a phone, and all four were needed every time our child ate. The protein range from the metabolic clinic was simple on paper. Turning a messy toddler lunch into grams of protein, three times a day plus snacks, was not.
+I built Krestrel because our kitchen had a notebook, a calculator, a kitchen scale and a phone, and all four were needed every time our child ate. The protein range from the metabolic clinic was simple on paper but turning a messy toddler lunch into grams of protein, three times a day plus snacks, was not.
 
-Krestrel made the arithmetic disappear. The part that still took effort was the tapping: search a food, pick raw or cooked, type the grams, repeat for every food on the plate, while a hungry toddler is throwing peas. These days, most of our meals are logged with one sentence to Claude. Here is what that looks like, and what happens behind it.
+Krestrel allows me to log each meal and automatically calculates the protein. The part that still took effort was the tapping: search a food, pick raw or cooked, type the grams, repeat for every food on the plate.  These days, most of our meals are logged with a few sentences to Claude - what he ate and how much.
 
 ## What does logging a meal with Claude look like?
 
@@ -68,7 +68,7 @@ note: Example conversation with a fictional child. Values are reference figures 
 - **Ask the follow-up.** “How much protein is left today?” gets you the running balance against the range your care team set.
 - **Glance at the app** once the meal is logged, at least until you trust how your family’s phrases get matched.
 
-## What won’t Claude do?
+## What won’t AI do?
 
 - It can’t change a protein range, formula, medicine or dose, and it won’t suggest changes. Those questions go to your care team.
 - It can’t edit or delete anything. Corrections happen in the app.

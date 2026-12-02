@@ -1,7 +1,7 @@
 ---
-title: How to Ask Claude or ChatGPT About Your Child’s Care Log, Safely
-seo_title: Using Claude or ChatGPT With Your Child’s Care Log, Safely | Krestrel
-description: What Claude or ChatGPT can and can’t do with your child’s Krestrel care log, how to choose exactly what it sees, prompts that work, and how to keep it private.
+title: How to Ask Claude or ChatGPT About Your Child’s Care Log
+seo_title: Using Claude or ChatGPT With Your Child’s Care Log | Krestrel
+description: What Claude or ChatGPT can and can’t do with your child’s Krestrel care log, how to choose exactly what it sees, prompts that we used and how to keep it private.
 summary: What an AI assistant can and can’t do with your child’s Krestrel records, how to choose what it sees, and prompts that work.
 category: AI & connectors
 author: the Krestrel team
@@ -12,15 +12,15 @@ thumbnail: aiaccess
 color: lilac
 order: 3
 takeaways:
-  - You choose each child, each area, and No access, Read, or Read & add.
-  - An assistant can log meals, feeds, doses and health events, but can’t edit, delete, or change ranges or doses.
-  - Lab values read from a report are drafts until you confirm them in the app.
+  - You choose each child, each area, and 3 different level of permissions - No access, Read, or Read & add.
+  - An AI assistant can log meals, feeds, doses and health events, but can’t edit, delete, or change ranges or doses.
+  - You can upload a PDF to Chatgpt or Claude and values read from a report are drafts until you confirm them in the app.
   - Every request is listed in Recent AI activity, and one switch turns AI apps off for the family.
 related:
   - ai-meal-logging
   - appointment-management
 ---
-Krestrel can connect to Claude and ChatGPT so you can ask about, or add to, your child’s care log in plain words. It’s useful at 3am, in the car park before clinic, or with a toddler on one hip. It is also your child’s health information, so here is exactly what the connection does and how to keep it tight.
+Krestrel can connect to Claude and ChatGPT so you can ask about, or add to, your child’s care log in plain words. You can also ask it to summarize different sources - labs, medications, daily protein intake so you can share it directly with your doctors. 
 
 ## What can an AI assistant see in Krestrel?
 

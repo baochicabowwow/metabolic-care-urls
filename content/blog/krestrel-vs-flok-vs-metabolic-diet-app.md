@@ -3,24 +3,23 @@ title: Krestrel vs flok Health vs the Metabolic Diet App
 seo_title: Krestrel vs flok Health vs Metabolic Diet App (2026) | Krestrel
 description: A fair comparison of Krestrel, flok Health and the Metabolic Diet App for families managing PDE, PKU, MSUD, organic acidemias and other inherited metabolic disorders: platforms, price, diet tracking, labs, caregivers and privacy.
 summary: Three tools for families managing inherited metabolic disorders, compared fairly: platforms, price, diet tracking, labs, caregivers and privacy.
-category: Comparisons
+category: Tools
 author: the Krestrel team
 author_type: team
-published: 2026-11-28
+published: 2026-11-24
 reading_time: 9
 thumbnail: today
 color: apricot
 order: 2
 takeaways:
-  - Krestrel is an iPhone and iPad care log for families: protein against your dietitian’s range, formula, labs, growth, caregivers, an emergency plan, and Claude/ChatGPT connections.
+  - Krestrel is an iPhone and iPad care log for families: manage protein within your dietitian’s range, formula, labs, growth, caregivers, an emergency plan, and Claude/ChatGPT connections.
   - flok Health (iPhone and Android) pairs diet tracking with mood, symptoms, wearables and optional research participation.
   - The Metabolic Diet App is a free web tool using MetabolicPro nutrient data, with an exportable food diary and broad disorder coverage.
-  - All three are support tools; your metabolic team sets the diet.
 related:
   - tracking-lysine
   - ai-meal-logging
 ---
-If your child has an inherited metabolic disorder, you’ve probably been handed a protein number and a list of apps. Three come up often: **Krestrel** (ours), **flok Health**, and the **Metabolic Diet App** promoted by the Organic Acidemia Association. They overlap less than you’d think. This is a fair side-by-side, built only from what each publisher says publicly.
+If your child has an inherited metabolic disorder, you’ve probably been managing their care using a number of apps. There are two that are compared here along with Krestrel: **flok Health** and the **Metabolic Diet App** promoted by the Organic Acidemia Association. 
 
 <p class="k-disclaimer">We make Krestrel, so read this with that in mind. Competitor details come from their
       app-store listings and publishers’ pages as of 28 November 2026; features change, so check the current listing
@@ -50,9 +49,7 @@ Table: As of 28 November 2026, from each app’s public listing or publisher. �
 
 ## What is Krestrel best for?
 
-Families caring for a baby or young child day to day, where the metabolic diet sits inside everything else: bottles of metabolic formula, solids weighed on a scale, blood levels before each clinic visit, growth that changes the per-kg protein range, several caregivers logging into the same record, and an emergency summary ready to share. It also connects to Claude and ChatGPT for plain-language logging.
-
-**Limits to know:** iPhone and iPad only; English only; no reminders yet; it tracks total protein, with amino acids shown as estimates from your dietitian’s factor rather than as separate limits.
+Families looking for an app that provides comprehensive logging for a baby or young child day to day. Bottles of metabolic formula, solids weighed on a scale, blood levels before each clinic visit, growth that changes the per-kg protein range, several caregivers logging into the same record, and an emergency summary ready to share. It also connects to Claude and ChatGPT for plain-language logging.
 
 ## What is flok Health best for?
 
@@ -62,7 +59,7 @@ People of all ages with protein-metabolism disorders who want diet tracking alon
 
 Families who want a free, browser-based tracker with no download, nutrient data from the MetabolicPro database used by metabolic dietitians, homemade recipes, and a food diary they can export for the clinic. It covers a broad set of disorders, including several organic acidemias.
 
-## Can I use more than one?
+## Use more than One
 
 Yes, and some families do: for example, one app for the daily care log the whole household shares, and another for a specific purpose such as a research programme. Ask your metabolic dietitian which reports they find easiest to read.
 
@@ -76,14 +73,11 @@ Yes, and some families do: for example, one app for the daily care log the whole
 - [Metabolic Diet App: How it works](http://metabolicdietapp.org/manual.html)
 - [Krestrel features](../../features/)
 
-> [!warning]
-> **None of these apps replaces your metabolic team.** Your dietitian sets the diet; any app is a way to keep the record.
-
 ## Frequently asked questions
 
 ### What is the best app for tracking a metabolic diet?
 
-It depends on what you need. Krestrel focuses on whole-child daily care for families, including formula, labs, growth, caregivers and an emergency plan. flok Health adds symptom, mood and wearable tracking and optional research participation. The Metabolic Diet App is a free web tool with nutrient data from the MetabolicPro database and an exportable food diary.
+It depends on what you need. The Metabolic Diet App is a free web tool with nutrient data from the MetabolicPro database and an exportable food diary. Krestrel focuses on whole-child daily care for families, including formula, labs, growth, caregivers and an emergency plan. It also allows you to enter custom values for foods if you know how much protein is in your child's food. flok Health adds symptom, mood and wearable tracking and optional research participation. 
 
 ### Which app supports organic acidemias?
 
@@ -92,7 +86,3 @@ The Metabolic Diet App lists organic acidemias such as glutaric, isovaleric, met
 ### Are these apps free?
 
 Krestrel is free to download, with no ads. flok Health is listed as free on the App Store. The Metabolic Diet App is described by the Organic Acidemia Association as free. Check each app’s current terms.
-
-### Do any of these apps replace my metabolic dietitian?
-
-No. All three describe themselves as support or record-keeping tools. Your metabolic team sets the diet.

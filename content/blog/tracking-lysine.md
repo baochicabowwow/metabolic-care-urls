@@ -1,10 +1,8 @@
 ---
-title: Counting Protein (and Lysine) Without Losing the Plot
+title: Counting Protein (and specific amino acids) 
 description: A practical guide to tracking daily protein for a child on a protein- or lysine-restricted diet: per-kg protein ranges, weighing food, dietitian values, lysine estimates, and keeping a running total you can trust.
 summary: Treating the daily range as a budget, weighing what matters, where amino-acid estimates fit, and a history that never rewrites itself.
-category: Diet & protein
-# NOTE: placeholder byline. Replace with a real person before publishing,
-#       and don’t add clinical credentials unless the person holds them.
+category: Diet & protein.
 author: Priya Raman
 author_type: person
 author_role: Community
@@ -16,10 +14,10 @@ thumbnail: diet
 color: coral
 mid_cta: Keep the running total in your pocket with Krestrel on iPhone and iPad.
 takeaways:
-  - Treat your dietitian’s daily protein range as a budget and keep a running balance through the day.
-  - Weigh the foods that carry most of the protein; saved servings are close enough for very low-protein foods.
-  - Since version 1.4, Krestrel tracks total protein and shows lysine only as an estimate from your dietitian’s factor.
-  - Nutrients are frozen onto each meal when you log it, so correcting a food never changes past days.
+  - Track your dietitian’s daily protein range and keep a running balance through the day.
+  - Weigh the foods, then enter them in the diet tab.
+  - Krestrel tracks total protein and shows the amino acid you're interested in only as an estimate from your dietitian’s discretion.
+  - Nutrients are frozen onto each meal when you log it, so updating a food doesn't changes past values.
 related:
   - ai-meal-logging
   - day-start-hour
