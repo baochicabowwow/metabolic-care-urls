@@ -86,6 +86,27 @@ All user-entered data is **linked to the user's identity**; crash data is **not 
 - Since 1.6.1, the demo child needs a **date of birth under 5 years**, **sex** set to male or
   female, and a few weight and height entries, so the growth chart shows WHO percentile curves
   instead of the plain trend line and a "why curves are missing" message.
+- Since 1.6.2, give one provider an appointment with one **answered** question (with an
+  answer) and one **open** question, so the reviewer sees both states.
+
+## What's New (version 1.6.2)
+
+```
+Appointment answers
+• Record what the care team told you. Tap the circle next to an appointment question to mark it answered and add the answer. Tap an answered question to edit it.
+
+Quality of life improvements:
+• Delete any entry from its edit screen, including older entries opened from the Timeline.
+• Stopping a sleep timer that ran far too long now asks you to set the real end time first.
+• Connected AI apps find foods more reliably: plurals, close spellings and one-word or two-word names now match, and when an AI app isn't sure which food you meant, it asks you instead of adding a new one.
+
+Bug Fixes:
+• The Timeline day view no longer squeezes a whole day into one chip when a long sleep overlaps a busy moment.
+• Older medication doses opened from the Timeline now open for editing.
+• Feed totals no longer show long decimals like 27.900000000000002 oz.
+```
+
+No review-notes change needed for 1.6.2; nothing new needs explaining to App Review.
 
 ## What's New (version 1.6.1)
 
