@@ -62,8 +62,9 @@ All user-entered data is **linked to the user's identity**; crash data is **not 
 > collected. Nutrient values are reference figures from public food-composition tables (USDA
 > FoodData Central and other national databases, credited in Settings → About → Food data
 > sources), shown with an in-app "not medical advice" disclaimer; the app provides no
-> diagnosis. Families track total protein against a range their dietitian sets; any
-> amino-acid figure (e.g. lysine) is labelled as an estimate and has no limit attached. The app uses **no HealthKit/CareKit**, contains
+> diagnosis. Families track total protein against a range their dietitian sets. Amino-acid
+> figures (e.g. lysine), whether added up from foods' stored values or estimated from protein
+> with the dietitian's factor, are for information only and have no limit attached. The app uses **no HealthKit/CareKit**, contains
 > no advertising or third-party analytics, and performs no tracking (privacy manifest declares
 > tracking = false). Anonymous crash reports are sent to Sentry for diagnostics only — not
 > linked to the user's identity and never containing health data.
@@ -86,6 +87,58 @@ All user-entered data is **linked to the user's identity**; crash data is **not 
 - Since 1.6.1, the demo child needs a **date of birth under 5 years**, **sex** set to male or
   female, and a few weight and height entries, so the growth chart shows WHO percentile curves
   instead of the plain trend line and a "why curves are missing" message.
+- Since 1.6.2, give one provider an appointment with one **answered** question (with an
+  answer) and one **open** question, so the reviewer sees both states.
+- Since 1.7.0, the demo child should have **PDE** as their condition, and today's meals should
+  include one food with a **lysine** value and one without, so the protein card's lysine page
+  (swipe the card on Today) shows a total and names the food that isn't counted.
+
+## What's New (version 1.7.0)
+
+```
+Lysine beside protein
+• For children with PDE, swipe the protein card on Today or in Reports to see the day's lysine, added up from foods that have a lysine value. It tells you which foods aren't counted.
+• Custom foods and food corrections can now store a lysine value.
+• Totals that are missing a value for some foods now say so, and name those foods.
+• Connected AI apps can fill in protein, energy or lysine for foods already in your list when you ask.
+
+Bug Fixes:
+• Families who are already set up no longer land on the first-time setup screen. If the app can't load your child's record, it offers Try again.
+• The app no longer offers to create a new care circle when it simply couldn't load yours.
+• If you belong to two care circles, the app opens the one with your children.
+• Reports no longer calls past days "today".
+• When you misspell a food, connected AI apps now suggest close spellings and ask you before adding it.
+```
+
+Append to **App Review Information → Notes** for this version:
+
+> 1.7.0 adds a second page to the protein card for children with PDE (swipe the card on
+> Today): the day's lysine, added up from foods that have a lysine value. It is for
+> information only and has no limit; limits stay on protein and are entered by the family
+> from their dietitian. Connected AI apps can now, when asked, fill in protein, energy or
+> lysine values on foods in the family's food list.
+
+Also update the **Description** (Store listing below) and the AI review-notes paragraph,
+both changed for 1.7.0.
+
+## What's New (version 1.6.2)
+
+```
+Appointment answers
+• Record what the care team told you. Tap the circle next to an appointment question to mark it answered and add the answer. Tap an answered question to edit it.
+
+Quality of life improvements:
+• Delete any entry from its edit screen, including older entries opened from the Timeline.
+• Stopping a sleep timer that ran far too long now asks you to set the real end time first.
+• Connected AI apps find foods more reliably: plurals, close spellings and one-word or two-word names now match, and when an AI app isn't sure which food you meant, it asks you instead of adding a new one.
+
+Bug Fixes:
+• The Timeline day view no longer squeezes a whole day into one chip when a long sleep overlaps a busy moment.
+• Older medication doses opened from the Timeline now open for editing.
+• Feed totals no longer show long decimals like 27.900000000000002 oz.
+```
+
+No review-notes change needed for 1.6.2; nothing new needs explaining to App Review.
 
 ## What's New (version 1.6.1)
 
@@ -176,7 +229,7 @@ Don't repeat words already in the name or subtitle — Apple ignores duplicates.
 Krestrel is a record-keeping tool for parents and legal guardians of children with metabolic conditions.
 
 LOG MEALS AND PROTEIN
-Record what your child eats. Krestrel calculates per-meal and daily protein from public food-composition reference tables — USDA FoodData Central and national tables from Germany, Canada, the UK and France — and shows it against the minimum and maximum you enter from your child's care team, including how much is left today. If your dietitian gives you a factor, Krestrel can also show an amino-acid estimate such as lysine, clearly labelled as an estimate. Krestrel does not suggest, set, or adjust any limit.
+Record what your child eats. Krestrel calculates per-meal and daily protein from public food-composition reference tables — USDA FoodData Central and national tables from Germany, Canada, the UK and France — and shows it against the minimum and maximum you enter from your child's care team, including how much is left today. For children with PDE, Krestrel can also add up the day's lysine from foods that have a lysine value, and show an estimate from protein if your dietitian gives you a factor. Lysine figures are for information only. Krestrel does not suggest, set, or adjust any limit.
 
 TRACK DAILY CARE
 Feeding, sleep, diapers, medications given, growth measurements, milestones, appointments, and health-log entries, in one timeline your whole care circle shares.
@@ -203,7 +256,7 @@ the description names (the curated food list must be loaded and published first)
 - **5.1.1** consent + secure handling + in-app account deletion
 - **5.1.3** no HealthKit/CareKit; health data never used for ads/marketing
 - **1.4.1 / medical** public reference tables (credited in-app) + visible "not medical
-  advice" disclaimer; amino-acid figures labelled as estimates
+  advice" disclaimer; amino-acid figures for information only, with no limits
 - **2.1** working seeded demo account
 - **2.5.x** requests no camera/photo/microphone permissions in v1 — photo sharing is
   flag-gated off and its native module is excluded from the build (re-add the permissions
@@ -240,7 +293,9 @@ Re-confirm these answers with counsel when the privacy policy is reviewed.
 > add" access an AI app can add new entries such as a meal, feed, medicine dose,
 > provider or appointment. These appear in the app under the parent who connected it,
 > and the parent can edit or delete them there. An AI app can never change or delete
-> existing entries or account settings. Lab values an AI app reads from a report are
+> existing log entries or account settings. Since 1.7.0, when the parent asks, it can fill
+> in protein, energy or lysine values on foods in the family's food list (this needs the
+> parent's **Manage foods** permission; meals already logged keep their numbers). Lab values an AI app reads from a report are
 > saved only as drafts the parent must confirm. Settings → AI & connected apps lists
 > each connection, what it can access and its recent activity, and lets the parent
 > change access or disconnect. A primary caregiver can turn AI apps off for the whole
