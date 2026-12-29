@@ -98,16 +98,21 @@ All user-entered data is **linked to the user's identity**; crash data is **not 
 ```
 Lysine beside protein
 • For children with PDE, swipe the protein card on Today or in Reports to see the day's lysine, added up from foods that have a lysine value. It tells you which foods aren't counted.
-• Custom foods and food corrections can now store a lysine value.
+• Custom foods and food corrections can now store amino acids: lysine, tryptophan, phenylalanine, leucine, isoleucine, valine, methionine, arginine and threonine.
 • Totals that are missing a value for some foods now say so, and name those foods.
-• Connected AI apps can fill in protein, energy or lysine for foods already in your list when you ask.
+
+Connected AI apps
+• When you ask, they can fill in protein, energy or amino acid values for foods in your list.
+• You can now let an AI app delete entries. In Settings, under AI & connected apps, choose Read, add & delete for feeds, meals, medicines or appointments. It's off until you turn it on.
+• When you misspell a food, they now suggest close spellings and ask you before adding it.
 
 Bug Fixes:
-• Families who are already set up no longer land on the first-time setup screen. If the app can't load your child's record, it offers Try again.
-• The app no longer offers to create a new care circle when it simply couldn't load yours.
-• If you belong to two care circles, the app opens the one with your children.
+• Opening the app with no signal no longer signs you out. It says it can't connect, offers Try again, and opens by itself once you're back online.
+• Coming back online after a long time offline no longer risks losing entries you saved while offline.
+• If your sign-in ends or you delete your account, that account's saved data is now cleared from the device.
+• Families who are already set up no longer land on the first-time setup screen.
+• The app no longer offers to create a new care circle when it simply couldn't load yours, and if you belong to two care circles it opens the one with your children.
 • Reports no longer calls past days "today".
-• When you misspell a food, connected AI apps now suggest close spellings and ask you before adding it.
 ```
 
 Append to **App Review Information → Notes** for this version:
@@ -116,7 +121,10 @@ Append to **App Review Information → Notes** for this version:
 > Today): the day's lysine, added up from foods that have a lysine value. It is for
 > information only and has no limit; limits stay on protein and are entered by the family
 > from their dietitian. Connected AI apps can now, when asked, fill in protein, energy or
-> lysine values on foods in the family's food list.
+> amino-acid values on foods in the family's food list. A parent can also allow a connected
+> AI app to delete entries, per child and area, under Settings → AI & connected apps →
+> Change access ("Read, add & delete"); it is off for every connection until the parent
+> turns it on, and the demo account's sample connection has it on for feeds.
 
 Also update the **Description** (Store listing below) and the AI review-notes paragraph,
 both changed for 1.7.0.
@@ -292,10 +300,14 @@ Re-confirm these answers with counsel when the privacy policy is reviewed.
 > what it may see or add. Nothing is shared before the parent approves. With "read &
 > add" access an AI app can add new entries such as a meal, feed, medicine dose,
 > provider or appointment. These appear in the app under the parent who connected it,
-> and the parent can edit or delete them there. An AI app can never change or delete
-> existing log entries or account settings. Since 1.7.0, when the parent asks, it can fill
-> in protein, energy or lysine values on foods in the family's food list (this needs the
-> parent's **Manage foods** permission; meals already logged keep their numbers). Lab values an AI app reads from a report are
+> and the parent can edit or delete them there. An AI app can never change account
+> settings or existing log entries. Since 1.7.0, when the parent asks, it can fill in
+> protein, energy or amino-acid values on foods in the family's food list (this needs the
+> parent's **Manage foods** permission; meals already logged keep their numbers). Also since
+> 1.7.0, a parent can choose "Read, add & delete" for feeds, meals, medicines or appointments
+> in Change access, which lets the AI app delete an entry the parent could delete
+> themselves. It is off for every connection until the parent picks it, and labs, the health
+> log, foods, medicines and providers can never be deleted this way. Lab values an AI app reads from a report are
 > saved only as drafts the parent must confirm. Settings → AI & connected apps lists
 > each connection, what it can access and its recent activity, and lets the parent
 > change access or disconnect. A primary caregiver can turn AI apps off for the whole
@@ -308,7 +320,8 @@ Re-confirm these answers with counsel when the privacy policy is reviewed.
 
 - Family AI switch **on**, and the demo primary's own **Connect AI apps** permission on.
 - One `mcp_grants` connection, e.g. client name "Claude (demo)": Diet & protein, feeds and
-  labs set to read & add.
+  labs set to read & add. Since 1.7.0, set feeds to **Read, add & delete** (see migration 059 for the column) so
+  the reviewer can see that level in Change access.
 - A few `mcp_audit` rows.
 - One pending `ai_drafts` row of kind `lab_results`.
 - Optional: one meal logged by the demo connection, so an AI-added entry shows in the meal log.
