@@ -96,8 +96,8 @@ All user-entered data is **linked to the user's identity**; crash data is **not 
 ## What's New (version 1.7.0)
 
 ```
-Lysine beside protein
-• For children with PDE, swipe the protein card on Today or in Reports to see the day's lysine, added up from foods that have a lysine value. It tells you which foods aren't counted.
+Amino acids beside protein
+• Swipe the protein card on Today or in Reports to see the day's amino acids, added up from foods that have a value: lysine for PDE, plus any amino acid your dietitian has given you a factor for. It tells you which foods aren't counted.
 • Custom foods and food corrections can now store amino acids: lysine, tryptophan, phenylalanine, leucine, isoleucine, valine, methionine, arginine and threonine.
 • Totals that are missing a value for some foods now say so, and name those foods.
 
@@ -117,9 +117,9 @@ Bug Fixes:
 
 Append to **App Review Information → Notes** for this version:
 
-> 1.7.0 adds a second page to the protein card for children with PDE (swipe the card on
-> Today): the day's lysine, added up from foods that have a lysine value. It is for
-> information only and has no limit; limits stay on protein and are entered by the family
+> 1.7.0 adds amino-acid pages to the protein card (swipe the card on Today): lysine for
+> children with PDE, plus any amino acid the family has a dietitian's factor for, added up
+> from foods that have a value for it. They are for information only and have no limit; limits stay on protein and are entered by the family
 > from their dietitian. Connected AI apps can now, when asked, fill in protein, energy or
 > amino-acid values on foods in the family's food list. A parent can also allow a connected
 > AI app to delete entries, per child and area, under Settings → AI & connected apps →
