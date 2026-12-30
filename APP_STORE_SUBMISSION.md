@@ -113,6 +113,7 @@ Bug Fixes:
 • Families who are already set up no longer land on the first-time setup screen.
 • The app no longer offers to create a new care circle when it simply couldn't load yours, and if you belong to two care circles it opens the one with your children.
 • Reports no longer calls past days "today".
+• Setting a protein range no longer asks every family for a lysine factor, so a PKU or other family can't save theirs as lysine by mistake. It's offered only for PDE; other amino acid factors are added by name in your child's profile.
 ```
 
 Append to **App Review Information → Notes** for this version:
