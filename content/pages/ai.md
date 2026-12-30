@@ -34,11 +34,11 @@ add:
   - "**Log a feed, a medicine dose or a health-log entry**"
   - "**Add a provider, an appointment or a question** for the next visit"
   - "**Propose lab results** read from a report, saved as a draft you confirm in the app"
-  - No editing, no deleting, no settings, no photos
+  - No editing, no settings, no photos. Deleting only if you turn it on (below)
 
 control_kicker: You stay in control
 control_title: Per child, per area, read or add.
-control_text: When you connect, you pick each child and each area (feeds, diet, labs, medicines, appointments, emergency plan) and whether the assistant may only read or also add. Change it any time in Settings → AI & connected apps.
+control_text: When you connect, you pick each child and each area (feeds, diet, labs, medicines, appointments, emergency plan) and whether the assistant may only read or also add. Change it any time in Settings → AI & connected apps, where you can also let it delete feeds, meals, doses or appointments. Deleting is off until you turn it on.
 control_points:
   - Recent AI activity lists every request
   - One switch turns AI apps off for the family
@@ -71,7 +71,7 @@ cta_title: Get Krestrel, then connect your assistant.
 ## Frequently asked questions
 
 ### Can Claude or ChatGPT change my child’s protein range or medicine doses?
-No. The Krestrel connection has no tool that changes a protein range, formula, medicine or dose, and it can’t edit or delete anything. Assistants are told to send those questions to your care team.
+No. The Krestrel connection has no tool that changes a protein range, formula, medicine or dose. It can’t edit your entries, and it can delete them only if you turn that on in the app. Assistants are told to send those questions to your care team.
 
 ### What can an AI assistant add to Krestrel?
 With Read & add access it can log meals, bottle feeds, medicine doses and health-log entries, add a provider, an appointment or a question for the next visit, and propose lab results. Proposed lab results are saved as a draft until you confirm them in the app.

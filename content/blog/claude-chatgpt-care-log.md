@@ -31,7 +31,7 @@ Only what you choose when you connect. For each child you pick each area (feeds,
 | With Read & add, it can | It can never |
 |---|---|
 | Log a meal, a bottle feed, a medicine dose or a health-log entry | Change a protein range, formula, medicine or dose |
-| Add a provider, an appointment, or a question for the next visit | Edit or delete anything |
+| Add a provider, an appointment, or a question for the next visit | Edit your entries, or delete them unless you turn on **Read, add & delete** in the app |
 | Propose lab results from a report, saved as a draft you confirm | Change settings or caregiver permissions |
 | Look up foods in your child’s food list | See photos |
 

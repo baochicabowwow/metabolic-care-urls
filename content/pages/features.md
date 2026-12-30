@@ -111,7 +111,7 @@ Connect Krestrel to Claude or ChatGPT and ask about, or add to, the care log in 
 - Log meals, feeds, doses and health events; add appointment questions
 - Lab values an assistant reads from a report wait as drafts you confirm
 - Every request listed under Recent AI activity; one switch turns it off for the family
-- An assistant can’t edit or delete anything or change settings
+- An assistant can’t edit your logs or change settings, and deletes only if you turn that on
 
 ### Widgets, offline use and comfort settings {#everyday nav="Everyday"}
 Home-screen widgets show the time since the last bottle, meal, diaper and dose. Krestrel keeps working offline and sends new entries when you’re back online.
