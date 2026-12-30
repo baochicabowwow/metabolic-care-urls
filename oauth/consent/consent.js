@@ -39,7 +39,7 @@
 
   var CAPS = [
     { key: 'feeds', label: 'Feeds, sleep, diapers & growth', hint: 'Bottles, nursing, sleep, diapers, temperature, weight', canWrite: true, def: 'read' },
-    { key: 'diet', label: 'Diet & protein', hint: 'Meals, daily protein, the protein range from your care team. “Read & add” lets it log meals, add a food that isn’t in your list, and change the protein, energy or lysine of foods in it', canWrite: true, def: 'read' },
+    { key: 'diet', label: 'Diet & protein', hint: 'Meals, daily protein, the protein range from your care team. “Read & add” lets it log meals, add a food that isn’t in your list, and change the protein, energy or amino acids of foods in it', canWrite: true, def: 'read' },
     { key: 'labs', label: 'Labs', hint: 'Blood results and target ranges. “Read & add” lets it propose values for you to confirm', canWrite: true, def: 'none', perm: 'can_view_labs' },
     { key: 'meds', label: 'Medicines', hint: 'Medication list and doses given', canWrite: true, def: 'none' },
     { key: 'appointments', label: 'Appointments', hint: 'Providers, visits, questions for the next visit', canWrite: true, def: 'none', perm: 'can_view_appointments' },

@@ -71,7 +71,7 @@ note: Example conversation with a fictional child. Values are reference figures 
 ## What won’t AI do?
 
 - It can’t change a protein range, formula, medicine or dose, and it won’t suggest changes. Those questions go to your care team.
-- It can’t edit or delete anything. Corrections happen in the app.
+- It can’t edit a logged meal, and it can’t delete anything unless you turn on **Read, add & delete** in the app. Corrections happen in the app. It can set the protein, energy or amino acids of a food in your list when you ask.
 - It only sees the children and areas you allowed. Logging meals needs **Read & add** on diet; you can give Read on labs and nothing at all on everything else.
 - Every request appears under **Recent AI activity** in Krestrel, and one switch turns AI apps off for the whole family.
 
